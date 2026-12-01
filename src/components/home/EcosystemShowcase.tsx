@@ -40,7 +40,7 @@ const PRODUCTS: readonly EcosystemProduct[] = [
     key: "workspace",
     name: "TAKATAK Workspace",
     icon: LayoutDashboard,
-    accent: "var(--primary)",
+    accent: "var(--brand-accent-blue)",
     role: { en: "Control plane", fr: "Centre de contrôle" },
     desc: {
       en: "One login and one dashboard for every TAKATAK service you use.",
@@ -77,7 +77,7 @@ const PRODUCTS: readonly EcosystemProduct[] = [
     key: "flexs",
     name: FLEXS.name,
     icon: Target,
-    accent: "var(--brand-accent-amber)",
+    accent: "var(--brand-accent-blue)",
     role: { en: "Lead capture", fr: "Capture de prospects" },
     desc: {
       en: "Turns the attention your visibility creates into tracked opportunities.",
@@ -96,7 +96,7 @@ const PRODUCTS: readonly EcosystemProduct[] = [
     key: "social",
     name: "TAKATAK Social",
     icon: Share2,
-    accent: "var(--brand-accent-magenta)",
+    accent: "var(--brand-accent-sky)",
     role: { en: "Social media", fr: "Médias sociaux" },
     desc: {
       en: "Plan, publish and manage your social presence from one native TAKATAK workspace.",
@@ -114,7 +114,7 @@ const PRODUCTS: readonly EcosystemProduct[] = [
     key: "ads",
     name: "TAKATAK Ads",
     icon: Megaphone,
-    accent: "var(--brand-accent-violet)",
+    accent: "var(--brand-accent-silver)",
     role: { en: "Local ad network", fr: "Réseau publicitaire local" },
     desc: {
       en: "Sponsor and ad placements across TAKATAK network sites, sold per site or as cross-site packages.",
@@ -172,8 +172,8 @@ export function EcosystemShowcase() {
       <SectionTransition direction="to-dark" className="absolute inset-x-0 top-0" />
       <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="tk-aurora tk-aurora-a left-[-10%] top-[-10%] h-[420px] w-[520px] bg-[var(--brand-accent-cyan)] opacity-30" />
-        <div className="tk-aurora tk-aurora-b right-[-8%] top-[30%] h-[480px] w-[560px] bg-[var(--brand-accent-magenta)] opacity-25" />
-        <div className="tk-aurora tk-aurora-a bottom-[-20%] left-[30%] h-[400px] w-[600px] bg-[var(--brand-accent-violet)] opacity-30" />
+        <div className="tk-aurora tk-aurora-b right-[-8%] top-[30%] h-[480px] w-[560px] bg-[var(--brand-accent-blue)] opacity-25" />
+        <div className="tk-aurora tk-aurora-a bottom-[-20%] left-[30%] h-[400px] w-[600px] bg-[var(--brand-accent-deep)] opacity-30" />
       </div>
 
       <div className="relative mx-auto max-w-[1280px] px-4 py-20 md:py-28">

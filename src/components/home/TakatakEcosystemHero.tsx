@@ -43,7 +43,7 @@ export function TakatakEcosystemHero() {
           {/* Sales zone */}
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-foreground/85 backdrop-blur">
-              <Sparkles size={12} className="text-[var(--brand-accent-amber)]" aria-hidden />
+              <Sparkles size={12} className="text-[var(--brand-accent-sky)]" aria-hidden />
               {tx({ en: "The digital system behind your business", fr: "Le système numérique derrière votre entreprise" })}
             </span>
 
