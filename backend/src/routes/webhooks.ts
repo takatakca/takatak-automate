@@ -40,10 +40,18 @@ async function alreadyProcessed(id: string, source: string): Promise<boolean> {
   try {
     await prisma.webhookEvent.create({ data: { id, source } });
     return false;
-  } catch {
-    return true; // unique constraint -> duplicate
+  } catch (error) {
+    // Database outages are not duplicate deliveries.
+    if (error && typeof error === "object" && "code" in error && error.code === "P2002") return true;
+    throw error;
   }
 }
+
+/** An event must be retryable after downstream database work fails. */
+async function unmarkEvent(id: string, source: string): Promise<void> {
+  await prisma.webhookEvent.deleteMany({ where: { id, source } });
+}
+
 
 webhooksRouter.post(
   "/api/public/webhooks/upmind",
@@ -51,19 +59,23 @@ webhooksRouter.post(
   async (req, res) => {
     const body = req.body as Buffer;
     const sig = req.header("x-webhook-signature");
-    if (env.UPMIND_WEBHOOK_SECRET) {
-      if (!verifyHmac(env.UPMIND_WEBHOOK_SECRET, body.toString("utf8"), sig ?? null)) {
-        return res.status(401).send("invalid_signature");
-      }
+    if (!env.UPMIND_WEBHOOK_SECRET) return res.status(503).send("webhook_not_configured");
+    if (!Buffer.isBuffer(body)) return res.status(415).send("invalid_content_type");
+    if (!verifyHmac(env.UPMIND_WEBHOOK_SECRET, body.toString("utf8"), sig ?? null)) {
+      return res.status(401).send("invalid_signature");
     }
-    const parsed = UpmindPayload.safeParse(JSON.parse(body.toString("utf8")));
+    let payload: unknown;
+    try { payload = JSON.parse(body.toString("utf8")); }
+    catch { return res.status(400).send("invalid_json"); }
+    const parsed = UpmindPayload.safeParse(payload);
     if (!parsed.success) return res.status(400).send("invalid_payload");
     const p = parsed.data;
 
+    // Reserve idempotency before any side effect (including instance creation).
     if (await alreadyProcessed(p.id, "upmind")) {
       return res.json({ received: true, duplicate: true, processed: false });
     }
-
+    try {
     let instance =
       (p.orderId &&
         (await prisma.serviceInstance.findFirst({ where: { upmindOrderId: p.orderId } }))) ||
@@ -80,8 +92,12 @@ webhooksRouter.post(
         },
       });
     }
-    if (!instance) return res.status(202).json({ received: true, duplicate: false, processed: false, reason: "no_match" });
-
+    // Unknown orders are not considered processed. A later matching delivery
+    // must still be eligible for idempotent processing.
+    if (!instance) {
+      await unmarkEvent(p.id, "upmind");
+      return res.status(202).json({ received: true, duplicate: false, processed: false, reason: "no_match" });
+    }
     if (p.type === "order.paid") {
       await transition({ serviceInstanceId: instance.id, next: "paid", label: "Payment confirmed" });
       await transition({ serviceInstanceId: instance.id, next: "provisioning_queued", label: "Queued" });
@@ -93,6 +109,11 @@ webhooksRouter.post(
       await transition({ serviceInstanceId: instance.id, next: "cancelled", label: "Cancelled" });
     }
     res.json({ received: true, duplicate: false, processed: true });
+    } catch (error) {
+      await unmarkEvent(p.id, "upmind");
+      console.error("[webhooks] Upmind processing failed", error);
+      return res.status(503).json({ error: "webhook_processing_failed" });
+    }
   },
 );
 
@@ -117,12 +138,15 @@ webhooksRouter.post(
   async (req, res) => {
     const body = req.body as Buffer;
     const sig = req.header("x-webhook-signature");
-    if (env.AUTOMATION_WEBHOOK_SECRET) {
-      if (!verifyHmac(env.AUTOMATION_WEBHOOK_SECRET, body.toString("utf8"), sig ?? null)) {
-        return res.status(401).send("invalid_signature");
-      }
+    if (!env.AUTOMATION_WEBHOOK_SECRET) return res.status(503).send("webhook_not_configured");
+    if (!Buffer.isBuffer(body)) return res.status(415).send("invalid_content_type");
+    if (!verifyHmac(env.AUTOMATION_WEBHOOK_SECRET, body.toString("utf8"), sig ?? null)) {
+      return res.status(401).send("invalid_signature");
     }
-    const parsed = AutomationPayload.safeParse(JSON.parse(body.toString("utf8")));
+    let payload: unknown;
+    try { payload = JSON.parse(body.toString("utf8")); }
+    catch { return res.status(400).send("invalid_json"); }
+    const parsed = AutomationPayload.safeParse(payload);
     if (!parsed.success) return res.status(400).send("invalid_payload");
     const p = parsed.data;
 
@@ -130,19 +154,25 @@ webhooksRouter.post(
       return res.json({ received: true, duplicate: true, processed: false });
     }
 
-    await transition({
-      serviceInstanceId: p.serviceInstanceId,
-      next: p.state,
-      label: p.label,
-      message: p.message,
-    });
-    if (p.jobId) {
-      await prisma.automationJob.update({
-        where: { id: p.jobId },
-        data: { status: p.jobStatus ?? "succeeded", lastError: p.jobError ?? null },
-      }).catch(() => undefined);
+    try {
+      await transition({
+        serviceInstanceId: p.serviceInstanceId,
+        next: p.state,
+        label: p.label,
+        message: p.message,
+      });
+      if (p.jobId) {
+        await prisma.automationJob.updateMany({
+          where: { id: p.jobId },
+          data: { status: p.jobStatus ?? "succeeded", lastError: p.jobError ?? null },
+        });
+      }
+      return res.json({ received: true, duplicate: false, processed: true });
+    } catch (error) {
+      await unmarkEvent(p.id, "automation");
+      console.error("[webhooks] Automation processing failed", error);
+      return res.status(503).json({ error: "webhook_processing_failed" });
     }
-    res.json({ received: true, duplicate: false, processed: true });
   },
 );
 
@@ -158,13 +188,10 @@ webhooksRouter.post(
   raw({ type: "application/json" }),
   async (req, res) => {
     const body = req.body as Buffer;
+    if (!Buffer.isBuffer(body)) return res.status(415).send("invalid_content_type");
     const sig = req.header("stripe-signature") ?? req.header("x-webhook-signature");
     const event = verifyPaymentWebhook(body.toString("utf8"), sig);
     if (!event) return res.status(401).send("invalid_signature");
-
-    if (await alreadyProcessed(event.id, "payments")) {
-      return res.json({ received: true, duplicate: true, processed: false });
-    }
 
     const next = mapPaymentEventToOrderState(event);
     if (!next) {
@@ -180,6 +207,30 @@ webhooksRouter.post(
       return res.status(202).json({ received: true, processed: false, reason: "order_not_found" });
     }
 
+    // Reconcile signed provider data with this order before recording payment.
+    if (next === "paid_to_takatak") {
+      const meta = (order.meta as Record<string, unknown> | null) ?? {};
+      const amountOk = typeof order.amountCents === "number" &&
+        order.amountCents > 0 && event.amountCents === order.amountCents;
+      const currencyOk = event.currency?.toUpperCase() === order.currency.toUpperCase();
+      const sessionOk = !event.type.startsWith("checkout.session.") ||
+        (typeof meta.providerSessionId === "string" && event.providerSessionId === meta.providerSessionId);
+      if (!amountOk || !currencyOk || !sessionOk) {
+        return res.status(409).json({ error: "payment_order_mismatch" });
+      }
+    }
+
+    // An expired or failed session cannot downgrade an already-settled order.
+    // Refunds remain eligible as an explicit processor state change.
+    if ((order.status === "paid_to_takatak" && !["paid_to_takatak", "refunded"].includes(next)) ||
+        (order.status === "refunded" && next !== "refunded")) {
+      return res.json({ received: true, processed: false, reason: "stale_payment_event" });
+    }
+    if (await alreadyProcessed(event.id, "payments")) {
+      return res.json({ received: true, duplicate: true, processed: false });
+    }
+
+    try {
     const orderStatus =
       next === "paid_to_takatak" ? "paid_to_takatak" :
       next === "cancelled" ? "cancelled" :
@@ -203,9 +254,9 @@ webhooksRouter.post(
 
     // Promotion lifecycle: redeem on paid, release on failure/cancel.
     if (next === "paid_to_takatak") {
-      await redeemPromotionForOrder(order.id).catch(() => undefined);
+      await redeemPromotionForOrder(order.id);
     } else if (next === "failed") {
-      await releasePromotionForOrder(order.id, "claimed").catch(() => undefined);
+      await releasePromotionForOrder(order.id, "claimed");
     } else if (next === "cancelled") {
       await releasePromotionForOrder(order.id, "claimed").catch(() => undefined);
     }
@@ -240,7 +291,7 @@ webhooksRouter.post(
         await prisma.clientProject.update({
           where: { id: meta.projectId },
           data: { paymentState },
-        }).catch(() => undefined);
+        });
         await prisma.projectAuditLog.create({
           data: {
             projectId: meta.projectId,
@@ -248,10 +299,17 @@ webhooksRouter.post(
             action: `payment.${next}`,
             data: { orderId: order.id, eventId: event.id, eventType: event.type },
           },
-        }).catch(() => undefined);
+        });
       }
     }
 
-    res.json({ received: true, duplicate: false, processed: true, mapped: next });
+    return res.json({ received: true, duplicate: false, processed: true, mapped: next });
+    } catch (error) {
+      // A failed downstream database write must not permanently poison the
+      // idempotency key and suppress a valid provider retry.
+      await unmarkEvent(event.id, "payments");
+      console.error("[webhooks] Payment processing failed", error);
+      return res.status(503).json({ error: "webhook_processing_failed" });
+    }
   },
 );

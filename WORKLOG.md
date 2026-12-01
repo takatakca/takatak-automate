@@ -1,0 +1,36 @@
+# Work log
+
+Newest first, one line per piece of work. Rule: `AGENTS.md` › Work log rule.
+Format: `YYYY-MM-DD | agent | branch → PR | status | what | next step`
+
+- 2026-10-16 | GPT-6 | main → direct commit | documented | Updated mandatory handoff/status/queue/deployment evidence for Render live prior SHA, new security commits and pending latest CI | Verify CI on main and Render latest SHA; close remaining backend integration gaps
+
+- 2026-10-16 | GPT-6 | main → direct commit | done | Restrict mediator-only freelancer messages server-side; remove risky duplicate admin project assignment and demo route aliases | Harden freelancer transition states and add CI regression tests
+
+- 2026-10-14 | GPT-6 | main → direct commit | documented | Confirmed successful CI Node SSR and backend for 098cc176 (run 38624516272); identified Render deploy stuck after successful build with no public server | Restore real Render deploy/instance and validate public /healthz + homepage before DNS/backend rollout
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Fix actual Node SSR HTTP 500 caused by removed TanStack Start .inputValidator API (migrated 4 functions to .validator); remove remaining legacy backend calls | Rerun CI homepage smoke, inspect Render publication, fix any new runtime errors
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Extend CI from mere build artifacts to live Node /healthz and SSR homepage requests | Fix actual runtime failure if smoke job red; confirm Render has a live deployment
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Use CI-proven deterministic backend npm ci --include=dev for Render API/workers, document database safeguards | Verify latest CI, provision secure production DB only with owner-backed configuration
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Reserve Upmind idempotency before side effects; protect refunded orders from replayed paid sessions | Verify GitHub CI and add webhook transaction tests
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Make webhook redelivery retryable after processing failure, avoid marking unknown orders handled, reject stale payment downgrades | Add webhook atomic transaction and replay tests before real payment volume
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Close portal launch URL entitlement bypass and stop falsely reporting unpersisted domain/hosting requests as received | Verify CI, backend readiness and proper translated UX messaging
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Fail closed when frontend API endpoint is absent; never send TAKATAK bearer credentials to legacy Render backend | Set RENDER_API_BASE_URL only after new backend is deployed and verified
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Add CI, adapt Node SSR to Nitro .output, require active portal entitlement, protect admin delivery/revision/dispute/grace states | Inspect CI and Render runtime; fix any further build/start issue
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Render frontend created; corrected production npm install omitting build plugins; added five mandatory handoff docs | Check Render auto-deploy result, fix next build/runtime failure, provision secure backend only with production credentials
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Correct Vite 7 vs TanStack Start Vite 8 peer dependency reported by actual Render build | Validate next Render build and address remaining runtime failures
+
+- 2026-10-14 | GPT-6 | main → direct commit | done | Stop synthetic payouts from being marked released without processor confirmation | Implement provider-confirmed transfer and audit trail before live payouts
+- 2026-10-14 | GPT-6 | main → direct commit | done | Guard client delivery approval and disputes, match AI intake to owned service, reject fake upload URLs | Implement real object storage and production flow validation
+- 2026-10-14 | GPT-6 | main → direct commit | done | Worker-safe optional portal signing, Stripe config guard and checkout metadata, frontend liveness, documented deployment requirements | Confirm production Render linkage and health readiness
+- 2026-10-14 | GPT-6 | main → direct commit | done | Backend catalog price authority, signed-only webhooks, payment settlement verification, safe env flags/static serving, explicit Render auto-deploy | Confirm Render workspace/service bindings and execute production smoke checks before real payments
+- 2026-10-08 | claude (owner setup) | default branch | done | Added the work log rule, this log and the stop reminder | every agent follows AGENTS.md › Work log rule
