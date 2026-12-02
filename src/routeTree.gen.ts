@@ -9,143 +9,83 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as SignupRouteImport } from './routes/signup'
-import { Route as SearchRouteImport } from './routes/search'
-import { Route as PrivacyManagerRouteImport } from './routes/privacy-manager'
-import { Route as PricingRouteImport } from './routes/pricing'
-import { Route as OtpRouteImport } from './routes/otp'
-import { Route as McpRouteImport } from './routes/mcp'
-import { Route as MarketplaceRouteImport } from './routes/marketplace'
-import { Route as LoginRouteImport } from './routes/login'
-import { Route as HostingRouteImport } from './routes/hosting'
-import { Route as DomainRouteImport } from './routes/domain'
-import { Route as DealsRouteImport } from './routes/deals'
-import { Route as DashboardRouteImport } from './routes/dashboard'
-import { Route as CheckoutRouteImport } from './routes/checkout'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as ServicesIndexRouteImport } from './routes/services.index'
-import { Route as MarketplaceIndexRouteImport } from './routes/marketplace.index'
-import { Route as DashboardIndexRouteImport } from './routes/dashboard.index'
-import { Route as ServicesWebsitesRouteImport } from './routes/services.websites'
-import { Route as ServicesVoipRouteImport } from './routes/services.voip'
-import { Route as ServicesSocialMediaRouteImport } from './routes/services.social-media'
-import { Route as ServicesMobileAppsRouteImport } from './routes/services.mobile-apps'
-import { Route as ServicesMenuFlyerDesignRouteImport } from './routes/services.menu-flyer-design'
-import { Route as ServicesMarketplaceRouteImport } from './routes/services.marketplace'
-import { Route as ServicesMarketingRouteImport } from './routes/services.marketing'
-import { Route as ServicesLogoBrandingRouteImport } from './routes/services.logo-branding'
-import { Route as ServicesLocalListingsRouteImport } from './routes/services.local-listings'
-import { Route as ServicesLeadGenerationRouteImport } from './routes/services.lead-generation'
-import { Route as ServicesHostingRouteImport } from './routes/services.hosting'
-import { Route as ServicesDomainsRouteImport } from './routes/services.domains'
-import { Route as ServicesDataAdminRouteImport } from './routes/services.data-admin'
-import { Route as ServicesAutomationRouteImport } from './routes/services.automation'
-import { Route as ServicesAiBusinessToolsRouteImport } from './routes/services.ai-business-tools'
-import { Route as MarketplaceSearchRouteImport } from './routes/marketplace.search'
-import { Route as MarketplacePostProjectRouteImport } from './routes/marketplace.post-project'
-import { Route as DashboardWebsitesRouteImport } from './routes/dashboard.websites'
-import { Route as DashboardVoipRouteImport } from './routes/dashboard.voip'
-import { Route as DashboardSupportRouteImport } from './routes/dashboard.support'
-import { Route as DashboardSocialMediaRouteImport } from './routes/dashboard.social-media'
-import { Route as DashboardServicesRouteImport } from './routes/dashboard.services'
-import { Route as DashboardOverviewRouteImport } from './routes/dashboard.overview'
-import { Route as DashboardOrdersRouteImport } from './routes/dashboard.orders'
-import { Route as DashboardNotificationsRouteImport } from './routes/dashboard.notifications'
-import { Route as DashboardMobileAppsRouteImport } from './routes/dashboard.mobile-apps'
-import { Route as DashboardMarketplaceRouteImport } from './routes/dashboard.marketplace'
-import { Route as DashboardMarketingRouteImport } from './routes/dashboard.marketing'
-import { Route as DashboardLocalListingsRouteImport } from './routes/dashboard.local-listings'
-import { Route as DashboardLeadsRouteImport } from './routes/dashboard.leads'
-import { Route as DashboardInvoicesRouteImport } from './routes/dashboard.invoices'
-import { Route as DashboardHostingRouteImport } from './routes/dashboard.hosting'
-import { Route as DashboardFreelancerRouteImport } from './routes/dashboard.freelancer'
-import { Route as DashboardDomainsRouteImport } from './routes/dashboard.domains'
-import { Route as DashboardAiToolsRouteImport } from './routes/dashboard.ai-tools'
-import { Route as DashboardAccountRouteImport } from './routes/dashboard.account'
-import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
+import { Route as CheckoutRouteImport } from './routes/checkout'
+import { Route as DashboardRouteImport } from './routes/dashboard'
+import { Route as DealsRouteImport } from './routes/deals'
+import { Route as DomainRouteImport } from './routes/domain'
+import { Route as HostingRouteImport } from './routes/hosting'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as MarketplaceRouteImport } from './routes/marketplace'
+import { Route as McpRouteImport } from './routes/mcp'
+import { Route as OtpRouteImport } from './routes/otp'
+import { Route as PricingRouteImport } from './routes/pricing'
+import { Route as PrivacyManagerRouteImport } from './routes/privacy-manager'
+import { Route as SearchRouteImport } from './routes/search'
+import { Route as SignupRouteImport } from './routes/signup'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
-import { Route as DashboardMarketplaceIndexRouteImport } from './routes/dashboard.marketplace.index'
-import { Route as DashboardFreelancerIndexRouteImport } from './routes/dashboard.freelancer.index'
-import { Route as MarketplaceGigsIdRouteImport } from './routes/marketplace.gigs.$id'
-import { Route as MarketplaceCategorySlugRouteImport } from './routes/marketplace.category.$slug'
-import { Route as DashboardProjectsProjectIdRouteImport } from './routes/dashboard.projects.$projectId'
-import { Route as DashboardMarketplaceProjectsRouteImport } from './routes/dashboard.marketplace.projects'
-import { Route as DashboardMarketplaceMessagesRouteImport } from './routes/dashboard.marketplace.messages'
-import { Route as DashboardMarketplaceDeliveriesRouteImport } from './routes/dashboard.marketplace.deliveries'
-import { Route as DashboardFreelancerPayoutsRouteImport } from './routes/dashboard.freelancer.payouts'
-import { Route as DashboardFreelancerDeliveriesRouteImport } from './routes/dashboard.freelancer.deliveries'
-import { Route as DashboardAdminProjectsRouteImport } from './routes/dashboard.admin.projects'
-import { Route as DashboardAdminPayoutsRouteImport } from './routes/dashboard.admin.payouts'
-import { Route as DashboardAdminExceptionsRouteImport } from './routes/dashboard.admin.exceptions'
+import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
+import { Route as DashboardIndexRouteImport } from './routes/dashboard.index'
+import { Route as DashboardAccountRouteImport } from './routes/dashboard.account'
+import { Route as DashboardAiToolsRouteImport } from './routes/dashboard.ai-tools'
+import { Route as DashboardDomainsRouteImport } from './routes/dashboard.domains'
+import { Route as DashboardFreelancerRouteImport } from './routes/dashboard.freelancer'
+import { Route as DashboardHostingRouteImport } from './routes/dashboard.hosting'
+import { Route as DashboardInvoicesRouteImport } from './routes/dashboard.invoices'
+import { Route as DashboardLeadsRouteImport } from './routes/dashboard.leads'
+import { Route as DashboardLocalListingsRouteImport } from './routes/dashboard.local-listings'
+import { Route as DashboardMarketingRouteImport } from './routes/dashboard.marketing'
+import { Route as DashboardMarketplaceRouteImport } from './routes/dashboard.marketplace'
+import { Route as DashboardMobileAppsRouteImport } from './routes/dashboard.mobile-apps'
+import { Route as DashboardNotificationsRouteImport } from './routes/dashboard.notifications'
+import { Route as DashboardOrdersRouteImport } from './routes/dashboard.orders'
+import { Route as DashboardOverviewRouteImport } from './routes/dashboard.overview'
+import { Route as DashboardServicesRouteImport } from './routes/dashboard.services'
+import { Route as DashboardSocialMediaRouteImport } from './routes/dashboard.social-media'
+import { Route as DashboardSupportRouteImport } from './routes/dashboard.support'
+import { Route as DashboardVoipRouteImport } from './routes/dashboard.voip'
+import { Route as DashboardWebsitesRouteImport } from './routes/dashboard.websites'
+import { Route as MarketplaceIndexRouteImport } from './routes/marketplace.index'
+import { Route as MarketplacePostProjectRouteImport } from './routes/marketplace.post-project'
+import { Route as MarketplaceSearchRouteImport } from './routes/marketplace.search'
+import { Route as ServicesIndexRouteImport } from './routes/services.index'
+import { Route as ServicesAiBusinessToolsRouteImport } from './routes/services.ai-business-tools'
+import { Route as ServicesAutomationRouteImport } from './routes/services.automation'
+import { Route as ServicesDataAdminRouteImport } from './routes/services.data-admin'
+import { Route as ServicesDomainsRouteImport } from './routes/services.domains'
+import { Route as ServicesHostingRouteImport } from './routes/services.hosting'
+import { Route as ServicesLeadGenerationRouteImport } from './routes/services.lead-generation'
+import { Route as ServicesLocalListingsRouteImport } from './routes/services.local-listings'
+import { Route as ServicesLogoBrandingRouteImport } from './routes/services.logo-branding'
+import { Route as ServicesMarketingRouteImport } from './routes/services.marketing'
+import { Route as ServicesMarketplaceRouteImport } from './routes/services.marketplace'
+import { Route as ServicesMenuFlyerDesignRouteImport } from './routes/services.menu-flyer-design'
+import { Route as ServicesMobileAppsRouteImport } from './routes/services.mobile-apps'
+import { Route as ServicesSocialMediaRouteImport } from './routes/services.social-media'
+import { Route as ServicesVoipRouteImport } from './routes/services.voip'
+import { Route as ServicesWebsitesRouteImport } from './routes/services.websites'
 import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
+import { Route as DashboardAdminExceptionsRouteImport } from './routes/dashboard.admin.exceptions'
+import { Route as DashboardAdminPayoutsRouteImport } from './routes/dashboard.admin.payouts'
+import { Route as DashboardAdminProjectsRouteImport } from './routes/dashboard.admin.projects'
+import { Route as DashboardFreelancerIndexRouteImport } from './routes/dashboard.freelancer.index'
+import { Route as DashboardFreelancerDeliveriesRouteImport } from './routes/dashboard.freelancer.deliveries'
+import { Route as DashboardFreelancerPayoutsRouteImport } from './routes/dashboard.freelancer.payouts'
+import { Route as DashboardMarketplaceIndexRouteImport } from './routes/dashboard.marketplace.index'
+import { Route as DashboardMarketplaceDeliveriesRouteImport } from './routes/dashboard.marketplace.deliveries'
+import { Route as DashboardMarketplaceMessagesRouteImport } from './routes/dashboard.marketplace.messages'
+import { Route as DashboardMarketplaceProjectsRouteImport } from './routes/dashboard.marketplace.projects'
+import { Route as DashboardProjectsProjectIdRouteImport } from './routes/dashboard.projects.$projectId'
+import { Route as MarketplaceCategorySlugRouteImport } from './routes/marketplace.category.$slug'
+import { Route as MarketplaceGigsIdRouteImport } from './routes/marketplace.gigs.$id'
+import { Route as DashboardAdminProjectsIdRouteImport } from './routes/dashboard.admin.projects.$id'
 import { Route as DashboardFreelancerContractsIndexRouteImport } from './routes/dashboard.freelancer.contracts.index'
 import { Route as DashboardFreelancerContractsContractIdRouteImport } from './routes/dashboard.freelancer.contracts.$contractId'
-import { Route as DashboardAdminProjectsIdRouteImport } from './routes/dashboard.admin.projects.$id'
 
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SignupRoute = SignupRouteImport.update({
-  id: '/signup',
-  path: '/signup',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SearchRoute = SearchRouteImport.update({
-  id: '/search',
-  path: '/search',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyManagerRoute = PrivacyManagerRouteImport.update({
-  id: '/privacy-manager',
-  path: '/privacy-manager',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PricingRoute = PricingRouteImport.update({
-  id: '/pricing',
-  path: '/pricing',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const OtpRoute = OtpRouteImport.update({
-  id: '/otp',
-  path: '/otp',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const McpRoute = McpRouteImport.update({
-  id: '/mcp',
-  path: '/mcp',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MarketplaceRoute = MarketplaceRouteImport.update({
-  id: '/marketplace',
-  path: '/marketplace',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LoginRoute = LoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HostingRoute = HostingRouteImport.update({
-  id: '/hosting',
-  path: '/hosting',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DomainRoute = DomainRouteImport.update({
-  id: '/domain',
-  path: '/domain',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DealsRoute = DealsRouteImport.update({
-  id: '/deals',
-  path: '/deals',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DashboardRoute = DashboardRouteImport.update({
-  id: '/dashboard',
-  path: '/dashboard',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CheckoutRoute = CheckoutRouteImport.update({
@@ -153,199 +93,86 @@ const CheckoutRoute = CheckoutRouteImport.update({
   path: '/checkout',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const DashboardRoute = DashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesIndexRoute = ServicesIndexRouteImport.update({
-  id: '/services/',
-  path: '/services/',
+const DealsRoute = DealsRouteImport.update({
+  id: '/deals',
+  path: '/deals',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MarketplaceIndexRoute = MarketplaceIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => MarketplaceRoute,
+const DomainRoute = DomainRouteImport.update({
+  id: '/domain',
+  path: '/domain',
+  getParentRoute: () => rootRouteImport,
 } as any)
+const HostingRoute = HostingRouteImport.update({
+  id: '/hosting',
+  path: '/hosting',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MarketplaceRoute = MarketplaceRouteImport.update({
+  id: '/marketplace',
+  path: '/marketplace',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const McpRoute = McpRouteImport.update({
+  id: '/mcp',
+  path: '/mcp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OtpRoute = OtpRouteImport.update({
+  id: '/otp',
+  path: '/otp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PricingRoute = PricingRouteImport.update({
+  id: '/pricing',
+  path: '/pricing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyManagerRoute = PrivacyManagerRouteImport.update({
+  id: '/privacy-manager',
+  path: '/privacy-manager',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SearchRoute = SearchRouteImport.update({
+  id: '/search',
+  path: '/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SignupRoute = SignupRouteImport.update({
+  id: '/signup',
+  path: '/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char91DotmcpChar93ListToolsRoute =
+  Char91DotmcpChar93ListToolsRouteImport.update({
+    id: '/.mcp/list-tools',
+    path: '/.mcp/list-tools',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char91DotwellKnownChar93OauthProtectedResourceRoute =
+  Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
+    id: '/.well-known/oauth-protected-resource',
+    path: '/.well-known/oauth-protected-resource',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const DashboardIndexRoute = DashboardIndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const ServicesWebsitesRoute = ServicesWebsitesRouteImport.update({
-  id: '/services/websites',
-  path: '/services/websites',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesVoipRoute = ServicesVoipRouteImport.update({
-  id: '/services/voip',
-  path: '/services/voip',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesSocialMediaRoute = ServicesSocialMediaRouteImport.update({
-  id: '/services/social-media',
-  path: '/services/social-media',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesMobileAppsRoute = ServicesMobileAppsRouteImport.update({
-  id: '/services/mobile-apps',
-  path: '/services/mobile-apps',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesMenuFlyerDesignRoute = ServicesMenuFlyerDesignRouteImport.update({
-  id: '/services/menu-flyer-design',
-  path: '/services/menu-flyer-design',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesMarketplaceRoute = ServicesMarketplaceRouteImport.update({
-  id: '/services/marketplace',
-  path: '/services/marketplace',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesMarketingRoute = ServicesMarketingRouteImport.update({
-  id: '/services/marketing',
-  path: '/services/marketing',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesLogoBrandingRoute = ServicesLogoBrandingRouteImport.update({
-  id: '/services/logo-branding',
-  path: '/services/logo-branding',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesLocalListingsRoute = ServicesLocalListingsRouteImport.update({
-  id: '/services/local-listings',
-  path: '/services/local-listings',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesLeadGenerationRoute = ServicesLeadGenerationRouteImport.update({
-  id: '/services/lead-generation',
-  path: '/services/lead-generation',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesHostingRoute = ServicesHostingRouteImport.update({
-  id: '/services/hosting',
-  path: '/services/hosting',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesDomainsRoute = ServicesDomainsRouteImport.update({
-  id: '/services/domains',
-  path: '/services/domains',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesDataAdminRoute = ServicesDataAdminRouteImport.update({
-  id: '/services/data-admin',
-  path: '/services/data-admin',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesAutomationRoute = ServicesAutomationRouteImport.update({
-  id: '/services/automation',
-  path: '/services/automation',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesAiBusinessToolsRoute = ServicesAiBusinessToolsRouteImport.update({
-  id: '/services/ai-business-tools',
-  path: '/services/ai-business-tools',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MarketplaceSearchRoute = MarketplaceSearchRouteImport.update({
-  id: '/search',
-  path: '/search',
-  getParentRoute: () => MarketplaceRoute,
-} as any)
-const MarketplacePostProjectRoute = MarketplacePostProjectRouteImport.update({
-  id: '/post-project',
-  path: '/post-project',
-  getParentRoute: () => MarketplaceRoute,
-} as any)
-const DashboardWebsitesRoute = DashboardWebsitesRouteImport.update({
-  id: '/websites',
-  path: '/websites',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardVoipRoute = DashboardVoipRouteImport.update({
-  id: '/voip',
-  path: '/voip',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardSupportRoute = DashboardSupportRouteImport.update({
-  id: '/support',
-  path: '/support',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardSocialMediaRoute = DashboardSocialMediaRouteImport.update({
-  id: '/social-media',
-  path: '/social-media',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardServicesRoute = DashboardServicesRouteImport.update({
-  id: '/services',
-  path: '/services',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardOverviewRoute = DashboardOverviewRouteImport.update({
-  id: '/overview',
-  path: '/overview',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardOrdersRoute = DashboardOrdersRouteImport.update({
-  id: '/orders',
-  path: '/orders',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardNotificationsRoute = DashboardNotificationsRouteImport.update({
-  id: '/notifications',
-  path: '/notifications',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardMobileAppsRoute = DashboardMobileAppsRouteImport.update({
-  id: '/mobile-apps',
-  path: '/mobile-apps',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardMarketplaceRoute = DashboardMarketplaceRouteImport.update({
-  id: '/marketplace',
-  path: '/marketplace',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardMarketingRoute = DashboardMarketingRouteImport.update({
-  id: '/marketing',
-  path: '/marketing',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardLocalListingsRoute = DashboardLocalListingsRouteImport.update({
-  id: '/local-listings',
-  path: '/local-listings',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardLeadsRoute = DashboardLeadsRouteImport.update({
-  id: '/leads',
-  path: '/leads',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardInvoicesRoute = DashboardInvoicesRouteImport.update({
-  id: '/invoices',
-  path: '/invoices',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardHostingRoute = DashboardHostingRouteImport.update({
-  id: '/hosting',
-  path: '/hosting',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardFreelancerRoute = DashboardFreelancerRouteImport.update({
-  id: '/freelancer',
-  path: '/freelancer',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardDomainsRoute = DashboardDomainsRouteImport.update({
-  id: '/domains',
-  path: '/domains',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardAiToolsRoute = DashboardAiToolsRouteImport.update({
-  id: '/ai-tools',
-  path: '/ai-tools',
   getParentRoute: () => DashboardRoute,
 } as any)
 const DashboardAccountRoute = DashboardAccountRouteImport.update({
@@ -353,68 +180,217 @@ const DashboardAccountRoute = DashboardAccountRouteImport.update({
   path: '/account',
   getParentRoute: () => DashboardRoute,
 } as any)
-const Char91DotwellKnownChar93OauthProtectedResourceRoute =
-  Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
-    id: '/.well-known/oauth-protected-resource',
-    path: '/.well-known/oauth-protected-resource',
+const DashboardAiToolsRoute = DashboardAiToolsRouteImport.update({
+  id: '/ai-tools',
+  path: '/ai-tools',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardDomainsRoute = DashboardDomainsRouteImport.update({
+  id: '/domains',
+  path: '/domains',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardFreelancerRoute = DashboardFreelancerRouteImport.update({
+  id: '/freelancer',
+  path: '/freelancer',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardHostingRoute = DashboardHostingRouteImport.update({
+  id: '/hosting',
+  path: '/hosting',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardInvoicesRoute = DashboardInvoicesRouteImport.update({
+  id: '/invoices',
+  path: '/invoices',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardLeadsRoute = DashboardLeadsRouteImport.update({
+  id: '/leads',
+  path: '/leads',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardLocalListingsRoute = DashboardLocalListingsRouteImport.update({
+  id: '/local-listings',
+  path: '/local-listings',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardMarketingRoute = DashboardMarketingRouteImport.update({
+  id: '/marketing',
+  path: '/marketing',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardMarketplaceRoute = DashboardMarketplaceRouteImport.update({
+  id: '/marketplace',
+  path: '/marketplace',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardMobileAppsRoute = DashboardMobileAppsRouteImport.update({
+  id: '/mobile-apps',
+  path: '/mobile-apps',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardNotificationsRoute = DashboardNotificationsRouteImport.update({
+  id: '/notifications',
+  path: '/notifications',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardOrdersRoute = DashboardOrdersRouteImport.update({
+  id: '/orders',
+  path: '/orders',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardOverviewRoute = DashboardOverviewRouteImport.update({
+  id: '/overview',
+  path: '/overview',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardServicesRoute = DashboardServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardSocialMediaRoute = DashboardSocialMediaRouteImport.update({
+  id: '/social-media',
+  path: '/social-media',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardSupportRoute = DashboardSupportRouteImport.update({
+  id: '/support',
+  path: '/support',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardVoipRoute = DashboardVoipRouteImport.update({
+  id: '/voip',
+  path: '/voip',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardWebsitesRoute = DashboardWebsitesRouteImport.update({
+  id: '/websites',
+  path: '/websites',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const MarketplaceIndexRoute = MarketplaceIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => MarketplaceRoute,
+} as any)
+const MarketplacePostProjectRoute = MarketplacePostProjectRouteImport.update({
+  id: '/post-project',
+  path: '/post-project',
+  getParentRoute: () => MarketplaceRoute,
+} as any)
+const MarketplaceSearchRoute = MarketplaceSearchRouteImport.update({
+  id: '/search',
+  path: '/search',
+  getParentRoute: () => MarketplaceRoute,
+} as any)
+const ServicesIndexRoute = ServicesIndexRouteImport.update({
+  id: '/services/',
+  path: '/services/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesAiBusinessToolsRoute = ServicesAiBusinessToolsRouteImport.update({
+  id: '/services/ai-business-tools',
+  path: '/services/ai-business-tools',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesAutomationRoute = ServicesAutomationRouteImport.update({
+  id: '/services/automation',
+  path: '/services/automation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesDataAdminRoute = ServicesDataAdminRouteImport.update({
+  id: '/services/data-admin',
+  path: '/services/data-admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesDomainsRoute = ServicesDomainsRouteImport.update({
+  id: '/services/domains',
+  path: '/services/domains',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesHostingRoute = ServicesHostingRouteImport.update({
+  id: '/services/hosting',
+  path: '/services/hosting',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesLeadGenerationRoute = ServicesLeadGenerationRouteImport.update({
+  id: '/services/lead-generation',
+  path: '/services/lead-generation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesLocalListingsRoute = ServicesLocalListingsRouteImport.update({
+  id: '/services/local-listings',
+  path: '/services/local-listings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesLogoBrandingRoute = ServicesLogoBrandingRouteImport.update({
+  id: '/services/logo-branding',
+  path: '/services/logo-branding',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesMarketingRoute = ServicesMarketingRouteImport.update({
+  id: '/services/marketing',
+  path: '/services/marketing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesMarketplaceRoute = ServicesMarketplaceRouteImport.update({
+  id: '/services/marketplace',
+  path: '/services/marketplace',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesMenuFlyerDesignRoute = ServicesMenuFlyerDesignRouteImport.update({
+  id: '/services/menu-flyer-design',
+  path: '/services/menu-flyer-design',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesMobileAppsRoute = ServicesMobileAppsRouteImport.update({
+  id: '/services/mobile-apps',
+  path: '/services/mobile-apps',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesSocialMediaRoute = ServicesSocialMediaRouteImport.update({
+  id: '/services/social-media',
+  path: '/services/social-media',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesVoipRoute = ServicesVoipRouteImport.update({
+  id: '/services/voip',
+  path: '/services/voip',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesWebsitesRoute = ServicesWebsitesRouteImport.update({
+  id: '/services/websites',
+  path: '/services/websites',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char91DotmcpChar93InvokeToolToolRoute =
+  Char91DotmcpChar93InvokeToolToolRouteImport.update({
+    id: '/.mcp/invoke-tool/$tool',
+    path: '/.mcp/invoke-tool/$tool',
     getParentRoute: () => rootRouteImport,
   } as any)
-const Char91DotmcpChar93ListToolsRoute =
-  Char91DotmcpChar93ListToolsRouteImport.update({
-    id: '/.mcp/list-tools',
-    path: '/.mcp/list-tools',
-    getParentRoute: () => rootRouteImport,
+const DashboardAdminExceptionsRoute =
+  DashboardAdminExceptionsRouteImport.update({
+    id: '/admin/exceptions',
+    path: '/admin/exceptions',
+    getParentRoute: () => DashboardRoute,
   } as any)
-const DashboardMarketplaceIndexRoute =
-  DashboardMarketplaceIndexRouteImport.update({
-    id: '/',
-    path: '/',
-    getParentRoute: () => DashboardMarketplaceRoute,
-  } as any)
+const DashboardAdminPayoutsRoute = DashboardAdminPayoutsRouteImport.update({
+  id: '/admin/payouts',
+  path: '/admin/payouts',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardAdminProjectsRoute = DashboardAdminProjectsRouteImport.update({
+  id: '/admin/projects',
+  path: '/admin/projects',
+  getParentRoute: () => DashboardRoute,
+} as any)
 const DashboardFreelancerIndexRoute =
   DashboardFreelancerIndexRouteImport.update({
     id: '/',
     path: '/',
-    getParentRoute: () => DashboardFreelancerRoute,
-  } as any)
-const MarketplaceGigsIdRoute = MarketplaceGigsIdRouteImport.update({
-  id: '/gigs/$id',
-  path: '/gigs/$id',
-  getParentRoute: () => MarketplaceRoute,
-} as any)
-const MarketplaceCategorySlugRoute = MarketplaceCategorySlugRouteImport.update({
-  id: '/category/$slug',
-  path: '/category/$slug',
-  getParentRoute: () => MarketplaceRoute,
-} as any)
-const DashboardProjectsProjectIdRoute =
-  DashboardProjectsProjectIdRouteImport.update({
-    id: '/projects/$projectId',
-    path: '/projects/$projectId',
-    getParentRoute: () => DashboardRoute,
-  } as any)
-const DashboardMarketplaceProjectsRoute =
-  DashboardMarketplaceProjectsRouteImport.update({
-    id: '/projects',
-    path: '/projects',
-    getParentRoute: () => DashboardMarketplaceRoute,
-  } as any)
-const DashboardMarketplaceMessagesRoute =
-  DashboardMarketplaceMessagesRouteImport.update({
-    id: '/messages',
-    path: '/messages',
-    getParentRoute: () => DashboardMarketplaceRoute,
-  } as any)
-const DashboardMarketplaceDeliveriesRoute =
-  DashboardMarketplaceDeliveriesRouteImport.update({
-    id: '/deliveries',
-    path: '/deliveries',
-    getParentRoute: () => DashboardMarketplaceRoute,
-  } as any)
-const DashboardFreelancerPayoutsRoute =
-  DashboardFreelancerPayoutsRouteImport.update({
-    id: '/payouts',
-    path: '/payouts',
     getParentRoute: () => DashboardFreelancerRoute,
   } as any)
 const DashboardFreelancerDeliveriesRoute =
@@ -423,27 +399,57 @@ const DashboardFreelancerDeliveriesRoute =
     path: '/deliveries',
     getParentRoute: () => DashboardFreelancerRoute,
   } as any)
-const DashboardAdminProjectsRoute = DashboardAdminProjectsRouteImport.update({
-  id: '/admin/projects',
-  path: '/admin/projects',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardAdminPayoutsRoute = DashboardAdminPayoutsRouteImport.update({
-  id: '/admin/payouts',
-  path: '/admin/payouts',
-  getParentRoute: () => DashboardRoute,
-} as any)
-const DashboardAdminExceptionsRoute =
-  DashboardAdminExceptionsRouteImport.update({
-    id: '/admin/exceptions',
-    path: '/admin/exceptions',
+const DashboardFreelancerPayoutsRoute =
+  DashboardFreelancerPayoutsRouteImport.update({
+    id: '/payouts',
+    path: '/payouts',
+    getParentRoute: () => DashboardFreelancerRoute,
+  } as any)
+const DashboardMarketplaceIndexRoute =
+  DashboardMarketplaceIndexRouteImport.update({
+    id: '/',
+    path: '/',
+    getParentRoute: () => DashboardMarketplaceRoute,
+  } as any)
+const DashboardMarketplaceDeliveriesRoute =
+  DashboardMarketplaceDeliveriesRouteImport.update({
+    id: '/deliveries',
+    path: '/deliveries',
+    getParentRoute: () => DashboardMarketplaceRoute,
+  } as any)
+const DashboardMarketplaceMessagesRoute =
+  DashboardMarketplaceMessagesRouteImport.update({
+    id: '/messages',
+    path: '/messages',
+    getParentRoute: () => DashboardMarketplaceRoute,
+  } as any)
+const DashboardMarketplaceProjectsRoute =
+  DashboardMarketplaceProjectsRouteImport.update({
+    id: '/projects',
+    path: '/projects',
+    getParentRoute: () => DashboardMarketplaceRoute,
+  } as any)
+const DashboardProjectsProjectIdRoute =
+  DashboardProjectsProjectIdRouteImport.update({
+    id: '/projects/$projectId',
+    path: '/projects/$projectId',
     getParentRoute: () => DashboardRoute,
   } as any)
-const Char91DotmcpChar93InvokeToolToolRoute =
-  Char91DotmcpChar93InvokeToolToolRouteImport.update({
-    id: '/.mcp/invoke-tool/$tool',
-    path: '/.mcp/invoke-tool/$tool',
-    getParentRoute: () => rootRouteImport,
+const MarketplaceCategorySlugRoute = MarketplaceCategorySlugRouteImport.update({
+  id: '/category/$slug',
+  path: '/category/$slug',
+  getParentRoute: () => MarketplaceRoute,
+} as any)
+const MarketplaceGigsIdRoute = MarketplaceGigsIdRouteImport.update({
+  id: '/gigs/$id',
+  path: '/gigs/$id',
+  getParentRoute: () => MarketplaceRoute,
+} as any)
+const DashboardAdminProjectsIdRoute =
+  DashboardAdminProjectsIdRouteImport.update({
+    id: '/$id',
+    path: '/$id',
+    getParentRoute: () => DashboardAdminProjectsRoute,
   } as any)
 const DashboardFreelancerContractsIndexRoute =
   DashboardFreelancerContractsIndexRouteImport.update({
@@ -456,12 +462,6 @@ const DashboardFreelancerContractsContractIdRoute =
     id: '/contracts/$contractId',
     path: '/contracts/$contractId',
     getParentRoute: () => DashboardFreelancerRoute,
-  } as any)
-const DashboardAdminProjectsIdRoute =
-  DashboardAdminProjectsIdRouteImport.update({
-    id: '/$id',
-    path: '/$id',
-    getParentRoute: () => DashboardAdminProjectsRoute,
   } as any)
 
 export interface FileRoutesByFullPath {
@@ -949,95 +949,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/signup': {
-      id: '/signup'
-      path: '/signup'
-      fullPath: '/signup'
-      preLoaderRoute: typeof SignupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/search': {
-      id: '/search'
-      path: '/search'
-      fullPath: '/search'
-      preLoaderRoute: typeof SearchRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy-manager': {
-      id: '/privacy-manager'
-      path: '/privacy-manager'
-      fullPath: '/privacy-manager'
-      preLoaderRoute: typeof PrivacyManagerRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/pricing': {
-      id: '/pricing'
-      path: '/pricing'
-      fullPath: '/pricing'
-      preLoaderRoute: typeof PricingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/otp': {
-      id: '/otp'
-      path: '/otp'
-      fullPath: '/otp'
-      preLoaderRoute: typeof OtpRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/mcp': {
-      id: '/mcp'
-      path: '/mcp'
-      fullPath: '/mcp'
-      preLoaderRoute: typeof McpRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/marketplace': {
-      id: '/marketplace'
-      path: '/marketplace'
-      fullPath: '/marketplace'
-      preLoaderRoute: typeof MarketplaceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/login': {
-      id: '/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof LoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/hosting': {
-      id: '/hosting'
-      path: '/hosting'
-      fullPath: '/hosting'
-      preLoaderRoute: typeof HostingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/domain': {
-      id: '/domain'
-      path: '/domain'
-      fullPath: '/domain'
-      preLoaderRoute: typeof DomainRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/deals': {
-      id: '/deals'
-      path: '/deals'
-      fullPath: '/deals'
-      preLoaderRoute: typeof DealsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/dashboard': {
-      id: '/dashboard'
-      path: '/dashboard'
-      fullPath: '/dashboard'
-      preLoaderRoute: typeof DashboardRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/checkout': {
@@ -1047,291 +963,95 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CheckoutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/dashboard': {
+      id: '/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof DashboardRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/services/': {
-      id: '/services/'
-      path: '/services'
-      fullPath: '/services/'
-      preLoaderRoute: typeof ServicesIndexRouteImport
+    '/deals': {
+      id: '/deals'
+      path: '/deals'
+      fullPath: '/deals'
+      preLoaderRoute: typeof DealsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/marketplace/': {
-      id: '/marketplace/'
-      path: '/'
-      fullPath: '/marketplace/'
-      preLoaderRoute: typeof MarketplaceIndexRouteImport
-      parentRoute: typeof MarketplaceRoute
-    }
-    '/dashboard/': {
-      id: '/dashboard/'
-      path: '/'
-      fullPath: '/dashboard/'
-      preLoaderRoute: typeof DashboardIndexRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/services/websites': {
-      id: '/services/websites'
-      path: '/services/websites'
-      fullPath: '/services/websites'
-      preLoaderRoute: typeof ServicesWebsitesRouteImport
+    '/domain': {
+      id: '/domain'
+      path: '/domain'
+      fullPath: '/domain'
+      preLoaderRoute: typeof DomainRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/services/voip': {
-      id: '/services/voip'
-      path: '/services/voip'
-      fullPath: '/services/voip'
-      preLoaderRoute: typeof ServicesVoipRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/social-media': {
-      id: '/services/social-media'
-      path: '/services/social-media'
-      fullPath: '/services/social-media'
-      preLoaderRoute: typeof ServicesSocialMediaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/mobile-apps': {
-      id: '/services/mobile-apps'
-      path: '/services/mobile-apps'
-      fullPath: '/services/mobile-apps'
-      preLoaderRoute: typeof ServicesMobileAppsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/menu-flyer-design': {
-      id: '/services/menu-flyer-design'
-      path: '/services/menu-flyer-design'
-      fullPath: '/services/menu-flyer-design'
-      preLoaderRoute: typeof ServicesMenuFlyerDesignRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/marketplace': {
-      id: '/services/marketplace'
-      path: '/services/marketplace'
-      fullPath: '/services/marketplace'
-      preLoaderRoute: typeof ServicesMarketplaceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/marketing': {
-      id: '/services/marketing'
-      path: '/services/marketing'
-      fullPath: '/services/marketing'
-      preLoaderRoute: typeof ServicesMarketingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/logo-branding': {
-      id: '/services/logo-branding'
-      path: '/services/logo-branding'
-      fullPath: '/services/logo-branding'
-      preLoaderRoute: typeof ServicesLogoBrandingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/local-listings': {
-      id: '/services/local-listings'
-      path: '/services/local-listings'
-      fullPath: '/services/local-listings'
-      preLoaderRoute: typeof ServicesLocalListingsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/lead-generation': {
-      id: '/services/lead-generation'
-      path: '/services/lead-generation'
-      fullPath: '/services/lead-generation'
-      preLoaderRoute: typeof ServicesLeadGenerationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/hosting': {
-      id: '/services/hosting'
-      path: '/services/hosting'
-      fullPath: '/services/hosting'
-      preLoaderRoute: typeof ServicesHostingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/domains': {
-      id: '/services/domains'
-      path: '/services/domains'
-      fullPath: '/services/domains'
-      preLoaderRoute: typeof ServicesDomainsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/data-admin': {
-      id: '/services/data-admin'
-      path: '/services/data-admin'
-      fullPath: '/services/data-admin'
-      preLoaderRoute: typeof ServicesDataAdminRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/automation': {
-      id: '/services/automation'
-      path: '/services/automation'
-      fullPath: '/services/automation'
-      preLoaderRoute: typeof ServicesAutomationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/ai-business-tools': {
-      id: '/services/ai-business-tools'
-      path: '/services/ai-business-tools'
-      fullPath: '/services/ai-business-tools'
-      preLoaderRoute: typeof ServicesAiBusinessToolsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/marketplace/search': {
-      id: '/marketplace/search'
-      path: '/search'
-      fullPath: '/marketplace/search'
-      preLoaderRoute: typeof MarketplaceSearchRouteImport
-      parentRoute: typeof MarketplaceRoute
-    }
-    '/marketplace/post-project': {
-      id: '/marketplace/post-project'
-      path: '/post-project'
-      fullPath: '/marketplace/post-project'
-      preLoaderRoute: typeof MarketplacePostProjectRouteImport
-      parentRoute: typeof MarketplaceRoute
-    }
-    '/dashboard/websites': {
-      id: '/dashboard/websites'
-      path: '/websites'
-      fullPath: '/dashboard/websites'
-      preLoaderRoute: typeof DashboardWebsitesRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/voip': {
-      id: '/dashboard/voip'
-      path: '/voip'
-      fullPath: '/dashboard/voip'
-      preLoaderRoute: typeof DashboardVoipRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/support': {
-      id: '/dashboard/support'
-      path: '/support'
-      fullPath: '/dashboard/support'
-      preLoaderRoute: typeof DashboardSupportRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/social-media': {
-      id: '/dashboard/social-media'
-      path: '/social-media'
-      fullPath: '/dashboard/social-media'
-      preLoaderRoute: typeof DashboardSocialMediaRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/services': {
-      id: '/dashboard/services'
-      path: '/services'
-      fullPath: '/dashboard/services'
-      preLoaderRoute: typeof DashboardServicesRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/overview': {
-      id: '/dashboard/overview'
-      path: '/overview'
-      fullPath: '/dashboard/overview'
-      preLoaderRoute: typeof DashboardOverviewRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/orders': {
-      id: '/dashboard/orders'
-      path: '/orders'
-      fullPath: '/dashboard/orders'
-      preLoaderRoute: typeof DashboardOrdersRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/notifications': {
-      id: '/dashboard/notifications'
-      path: '/notifications'
-      fullPath: '/dashboard/notifications'
-      preLoaderRoute: typeof DashboardNotificationsRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/mobile-apps': {
-      id: '/dashboard/mobile-apps'
-      path: '/mobile-apps'
-      fullPath: '/dashboard/mobile-apps'
-      preLoaderRoute: typeof DashboardMobileAppsRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/marketplace': {
-      id: '/dashboard/marketplace'
-      path: '/marketplace'
-      fullPath: '/dashboard/marketplace'
-      preLoaderRoute: typeof DashboardMarketplaceRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/marketing': {
-      id: '/dashboard/marketing'
-      path: '/marketing'
-      fullPath: '/dashboard/marketing'
-      preLoaderRoute: typeof DashboardMarketingRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/local-listings': {
-      id: '/dashboard/local-listings'
-      path: '/local-listings'
-      fullPath: '/dashboard/local-listings'
-      preLoaderRoute: typeof DashboardLocalListingsRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/leads': {
-      id: '/dashboard/leads'
-      path: '/leads'
-      fullPath: '/dashboard/leads'
-      preLoaderRoute: typeof DashboardLeadsRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/invoices': {
-      id: '/dashboard/invoices'
-      path: '/invoices'
-      fullPath: '/dashboard/invoices'
-      preLoaderRoute: typeof DashboardInvoicesRouteImport
-      parentRoute: typeof DashboardRoute
-    }
-    '/dashboard/hosting': {
-      id: '/dashboard/hosting'
+    '/hosting': {
+      id: '/hosting'
       path: '/hosting'
-      fullPath: '/dashboard/hosting'
-      preLoaderRoute: typeof DashboardHostingRouteImport
-      parentRoute: typeof DashboardRoute
+      fullPath: '/hosting'
+      preLoaderRoute: typeof HostingRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/dashboard/freelancer': {
-      id: '/dashboard/freelancer'
-      path: '/freelancer'
-      fullPath: '/dashboard/freelancer'
-      preLoaderRoute: typeof DashboardFreelancerRouteImport
-      parentRoute: typeof DashboardRoute
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/dashboard/domains': {
-      id: '/dashboard/domains'
-      path: '/domains'
-      fullPath: '/dashboard/domains'
-      preLoaderRoute: typeof DashboardDomainsRouteImport
-      parentRoute: typeof DashboardRoute
+    '/marketplace': {
+      id: '/marketplace'
+      path: '/marketplace'
+      fullPath: '/marketplace'
+      preLoaderRoute: typeof MarketplaceRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/dashboard/ai-tools': {
-      id: '/dashboard/ai-tools'
-      path: '/ai-tools'
-      fullPath: '/dashboard/ai-tools'
-      preLoaderRoute: typeof DashboardAiToolsRouteImport
-      parentRoute: typeof DashboardRoute
+    '/mcp': {
+      id: '/mcp'
+      path: '/mcp'
+      fullPath: '/mcp'
+      preLoaderRoute: typeof McpRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/dashboard/account': {
-      id: '/dashboard/account'
-      path: '/account'
-      fullPath: '/dashboard/account'
-      preLoaderRoute: typeof DashboardAccountRouteImport
-      parentRoute: typeof DashboardRoute
+    '/otp': {
+      id: '/otp'
+      path: '/otp'
+      fullPath: '/otp'
+      preLoaderRoute: typeof OtpRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/.well-known/oauth-protected-resource': {
-      id: '/.well-known/oauth-protected-resource'
-      path: '/.well-known/oauth-protected-resource'
-      fullPath: '/.well-known/oauth-protected-resource'
-      preLoaderRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRouteImport
+    '/pricing': {
+      id: '/pricing'
+      path: '/pricing'
+      fullPath: '/pricing'
+      preLoaderRoute: typeof PricingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy-manager': {
+      id: '/privacy-manager'
+      path: '/privacy-manager'
+      fullPath: '/privacy-manager'
+      preLoaderRoute: typeof PrivacyManagerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/search': {
+      id: '/search'
+      path: '/search'
+      fullPath: '/search'
+      preLoaderRoute: typeof SearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/signup': {
+      id: '/signup'
+      path: '/signup'
+      fullPath: '/signup'
+      preLoaderRoute: typeof SignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.mcp/list-tools': {
@@ -1341,81 +1061,298 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char91DotmcpChar93ListToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/dashboard/marketplace/': {
-      id: '/dashboard/marketplace/'
+    '/.well-known/oauth-protected-resource': {
+      id: '/.well-known/oauth-protected-resource'
+      path: '/.well-known/oauth-protected-resource'
+      fullPath: '/.well-known/oauth-protected-resource'
+      preLoaderRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard/': {
+      id: '/dashboard/'
       path: '/'
-      fullPath: '/dashboard/marketplace/'
-      preLoaderRoute: typeof DashboardMarketplaceIndexRouteImport
-      parentRoute: typeof DashboardMarketplaceRoute
-    }
-    '/dashboard/freelancer/': {
-      id: '/dashboard/freelancer/'
-      path: '/'
-      fullPath: '/dashboard/freelancer/'
-      preLoaderRoute: typeof DashboardFreelancerIndexRouteImport
-      parentRoute: typeof DashboardFreelancerRoute
-    }
-    '/marketplace/gigs/$id': {
-      id: '/marketplace/gigs/$id'
-      path: '/gigs/$id'
-      fullPath: '/marketplace/gigs/$id'
-      preLoaderRoute: typeof MarketplaceGigsIdRouteImport
-      parentRoute: typeof MarketplaceRoute
-    }
-    '/marketplace/category/$slug': {
-      id: '/marketplace/category/$slug'
-      path: '/category/$slug'
-      fullPath: '/marketplace/category/$slug'
-      preLoaderRoute: typeof MarketplaceCategorySlugRouteImport
-      parentRoute: typeof MarketplaceRoute
-    }
-    '/dashboard/projects/$projectId': {
-      id: '/dashboard/projects/$projectId'
-      path: '/projects/$projectId'
-      fullPath: '/dashboard/projects/$projectId'
-      preLoaderRoute: typeof DashboardProjectsProjectIdRouteImport
+      fullPath: '/dashboard/'
+      preLoaderRoute: typeof DashboardIndexRouteImport
       parentRoute: typeof DashboardRoute
     }
-    '/dashboard/marketplace/projects': {
-      id: '/dashboard/marketplace/projects'
-      path: '/projects'
-      fullPath: '/dashboard/marketplace/projects'
-      preLoaderRoute: typeof DashboardMarketplaceProjectsRouteImport
-      parentRoute: typeof DashboardMarketplaceRoute
+    '/dashboard/account': {
+      id: '/dashboard/account'
+      path: '/account'
+      fullPath: '/dashboard/account'
+      preLoaderRoute: typeof DashboardAccountRouteImport
+      parentRoute: typeof DashboardRoute
     }
-    '/dashboard/marketplace/messages': {
-      id: '/dashboard/marketplace/messages'
-      path: '/messages'
-      fullPath: '/dashboard/marketplace/messages'
-      preLoaderRoute: typeof DashboardMarketplaceMessagesRouteImport
-      parentRoute: typeof DashboardMarketplaceRoute
+    '/dashboard/ai-tools': {
+      id: '/dashboard/ai-tools'
+      path: '/ai-tools'
+      fullPath: '/dashboard/ai-tools'
+      preLoaderRoute: typeof DashboardAiToolsRouteImport
+      parentRoute: typeof DashboardRoute
     }
-    '/dashboard/marketplace/deliveries': {
-      id: '/dashboard/marketplace/deliveries'
-      path: '/deliveries'
-      fullPath: '/dashboard/marketplace/deliveries'
-      preLoaderRoute: typeof DashboardMarketplaceDeliveriesRouteImport
-      parentRoute: typeof DashboardMarketplaceRoute
+    '/dashboard/domains': {
+      id: '/dashboard/domains'
+      path: '/domains'
+      fullPath: '/dashboard/domains'
+      preLoaderRoute: typeof DashboardDomainsRouteImport
+      parentRoute: typeof DashboardRoute
     }
-    '/dashboard/freelancer/payouts': {
-      id: '/dashboard/freelancer/payouts'
-      path: '/payouts'
-      fullPath: '/dashboard/freelancer/payouts'
-      preLoaderRoute: typeof DashboardFreelancerPayoutsRouteImport
-      parentRoute: typeof DashboardFreelancerRoute
+    '/dashboard/freelancer': {
+      id: '/dashboard/freelancer'
+      path: '/freelancer'
+      fullPath: '/dashboard/freelancer'
+      preLoaderRoute: typeof DashboardFreelancerRouteImport
+      parentRoute: typeof DashboardRoute
     }
-    '/dashboard/freelancer/deliveries': {
-      id: '/dashboard/freelancer/deliveries'
-      path: '/deliveries'
-      fullPath: '/dashboard/freelancer/deliveries'
-      preLoaderRoute: typeof DashboardFreelancerDeliveriesRouteImport
-      parentRoute: typeof DashboardFreelancerRoute
+    '/dashboard/hosting': {
+      id: '/dashboard/hosting'
+      path: '/hosting'
+      fullPath: '/dashboard/hosting'
+      preLoaderRoute: typeof DashboardHostingRouteImport
+      parentRoute: typeof DashboardRoute
     }
-    '/dashboard/admin/projects': {
-      id: '/dashboard/admin/projects'
-      path: '/admin/projects'
-      fullPath: '/dashboard/admin/projects'
-      preLoaderRoute: typeof DashboardAdminProjectsRouteImport
+    '/dashboard/invoices': {
+      id: '/dashboard/invoices'
+      path: '/invoices'
+      fullPath: '/dashboard/invoices'
+      preLoaderRoute: typeof DashboardInvoicesRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/leads': {
+      id: '/dashboard/leads'
+      path: '/leads'
+      fullPath: '/dashboard/leads'
+      preLoaderRoute: typeof DashboardLeadsRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/local-listings': {
+      id: '/dashboard/local-listings'
+      path: '/local-listings'
+      fullPath: '/dashboard/local-listings'
+      preLoaderRoute: typeof DashboardLocalListingsRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/marketing': {
+      id: '/dashboard/marketing'
+      path: '/marketing'
+      fullPath: '/dashboard/marketing'
+      preLoaderRoute: typeof DashboardMarketingRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/marketplace': {
+      id: '/dashboard/marketplace'
+      path: '/marketplace'
+      fullPath: '/dashboard/marketplace'
+      preLoaderRoute: typeof DashboardMarketplaceRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/mobile-apps': {
+      id: '/dashboard/mobile-apps'
+      path: '/mobile-apps'
+      fullPath: '/dashboard/mobile-apps'
+      preLoaderRoute: typeof DashboardMobileAppsRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/notifications': {
+      id: '/dashboard/notifications'
+      path: '/notifications'
+      fullPath: '/dashboard/notifications'
+      preLoaderRoute: typeof DashboardNotificationsRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/orders': {
+      id: '/dashboard/orders'
+      path: '/orders'
+      fullPath: '/dashboard/orders'
+      preLoaderRoute: typeof DashboardOrdersRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/overview': {
+      id: '/dashboard/overview'
+      path: '/overview'
+      fullPath: '/dashboard/overview'
+      preLoaderRoute: typeof DashboardOverviewRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/services': {
+      id: '/dashboard/services'
+      path: '/services'
+      fullPath: '/dashboard/services'
+      preLoaderRoute: typeof DashboardServicesRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/social-media': {
+      id: '/dashboard/social-media'
+      path: '/social-media'
+      fullPath: '/dashboard/social-media'
+      preLoaderRoute: typeof DashboardSocialMediaRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/support': {
+      id: '/dashboard/support'
+      path: '/support'
+      fullPath: '/dashboard/support'
+      preLoaderRoute: typeof DashboardSupportRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/voip': {
+      id: '/dashboard/voip'
+      path: '/voip'
+      fullPath: '/dashboard/voip'
+      preLoaderRoute: typeof DashboardVoipRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/websites': {
+      id: '/dashboard/websites'
+      path: '/websites'
+      fullPath: '/dashboard/websites'
+      preLoaderRoute: typeof DashboardWebsitesRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/marketplace/': {
+      id: '/marketplace/'
+      path: '/'
+      fullPath: '/marketplace/'
+      preLoaderRoute: typeof MarketplaceIndexRouteImport
+      parentRoute: typeof MarketplaceRoute
+    }
+    '/marketplace/post-project': {
+      id: '/marketplace/post-project'
+      path: '/post-project'
+      fullPath: '/marketplace/post-project'
+      preLoaderRoute: typeof MarketplacePostProjectRouteImport
+      parentRoute: typeof MarketplaceRoute
+    }
+    '/marketplace/search': {
+      id: '/marketplace/search'
+      path: '/search'
+      fullPath: '/marketplace/search'
+      preLoaderRoute: typeof MarketplaceSearchRouteImport
+      parentRoute: typeof MarketplaceRoute
+    }
+    '/services/': {
+      id: '/services/'
+      path: '/services'
+      fullPath: '/services/'
+      preLoaderRoute: typeof ServicesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/ai-business-tools': {
+      id: '/services/ai-business-tools'
+      path: '/services/ai-business-tools'
+      fullPath: '/services/ai-business-tools'
+      preLoaderRoute: typeof ServicesAiBusinessToolsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/automation': {
+      id: '/services/automation'
+      path: '/services/automation'
+      fullPath: '/services/automation'
+      preLoaderRoute: typeof ServicesAutomationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/data-admin': {
+      id: '/services/data-admin'
+      path: '/services/data-admin'
+      fullPath: '/services/data-admin'
+      preLoaderRoute: typeof ServicesDataAdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/domains': {
+      id: '/services/domains'
+      path: '/services/domains'
+      fullPath: '/services/domains'
+      preLoaderRoute: typeof ServicesDomainsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/hosting': {
+      id: '/services/hosting'
+      path: '/services/hosting'
+      fullPath: '/services/hosting'
+      preLoaderRoute: typeof ServicesHostingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/lead-generation': {
+      id: '/services/lead-generation'
+      path: '/services/lead-generation'
+      fullPath: '/services/lead-generation'
+      preLoaderRoute: typeof ServicesLeadGenerationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/local-listings': {
+      id: '/services/local-listings'
+      path: '/services/local-listings'
+      fullPath: '/services/local-listings'
+      preLoaderRoute: typeof ServicesLocalListingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/logo-branding': {
+      id: '/services/logo-branding'
+      path: '/services/logo-branding'
+      fullPath: '/services/logo-branding'
+      preLoaderRoute: typeof ServicesLogoBrandingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/marketing': {
+      id: '/services/marketing'
+      path: '/services/marketing'
+      fullPath: '/services/marketing'
+      preLoaderRoute: typeof ServicesMarketingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/marketplace': {
+      id: '/services/marketplace'
+      path: '/services/marketplace'
+      fullPath: '/services/marketplace'
+      preLoaderRoute: typeof ServicesMarketplaceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/menu-flyer-design': {
+      id: '/services/menu-flyer-design'
+      path: '/services/menu-flyer-design'
+      fullPath: '/services/menu-flyer-design'
+      preLoaderRoute: typeof ServicesMenuFlyerDesignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/mobile-apps': {
+      id: '/services/mobile-apps'
+      path: '/services/mobile-apps'
+      fullPath: '/services/mobile-apps'
+      preLoaderRoute: typeof ServicesMobileAppsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/social-media': {
+      id: '/services/social-media'
+      path: '/services/social-media'
+      fullPath: '/services/social-media'
+      preLoaderRoute: typeof ServicesSocialMediaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/voip': {
+      id: '/services/voip'
+      path: '/services/voip'
+      fullPath: '/services/voip'
+      preLoaderRoute: typeof ServicesVoipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/websites': {
+      id: '/services/websites'
+      path: '/services/websites'
+      fullPath: '/services/websites'
+      preLoaderRoute: typeof ServicesWebsitesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/.mcp/invoke-tool/$tool': {
+      id: '/.mcp/invoke-tool/$tool'
+      path: '/.mcp/invoke-tool/$tool'
+      fullPath: '/.mcp/invoke-tool/$tool'
+      preLoaderRoute: typeof Char91DotmcpChar93InvokeToolToolRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard/admin/exceptions': {
+      id: '/dashboard/admin/exceptions'
+      path: '/admin/exceptions'
+      fullPath: '/dashboard/admin/exceptions'
+      preLoaderRoute: typeof DashboardAdminExceptionsRouteImport
       parentRoute: typeof DashboardRoute
     }
     '/dashboard/admin/payouts': {
@@ -1425,19 +1362,89 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DashboardAdminPayoutsRouteImport
       parentRoute: typeof DashboardRoute
     }
-    '/dashboard/admin/exceptions': {
-      id: '/dashboard/admin/exceptions'
-      path: '/admin/exceptions'
-      fullPath: '/dashboard/admin/exceptions'
-      preLoaderRoute: typeof DashboardAdminExceptionsRouteImport
+    '/dashboard/admin/projects': {
+      id: '/dashboard/admin/projects'
+      path: '/admin/projects'
+      fullPath: '/dashboard/admin/projects'
+      preLoaderRoute: typeof DashboardAdminProjectsRouteImport
       parentRoute: typeof DashboardRoute
     }
-    '/.mcp/invoke-tool/$tool': {
-      id: '/.mcp/invoke-tool/$tool'
-      path: '/.mcp/invoke-tool/$tool'
-      fullPath: '/.mcp/invoke-tool/$tool'
-      preLoaderRoute: typeof Char91DotmcpChar93InvokeToolToolRouteImport
-      parentRoute: typeof rootRouteImport
+    '/dashboard/freelancer/': {
+      id: '/dashboard/freelancer/'
+      path: '/'
+      fullPath: '/dashboard/freelancer/'
+      preLoaderRoute: typeof DashboardFreelancerIndexRouteImport
+      parentRoute: typeof DashboardFreelancerRoute
+    }
+    '/dashboard/freelancer/deliveries': {
+      id: '/dashboard/freelancer/deliveries'
+      path: '/deliveries'
+      fullPath: '/dashboard/freelancer/deliveries'
+      preLoaderRoute: typeof DashboardFreelancerDeliveriesRouteImport
+      parentRoute: typeof DashboardFreelancerRoute
+    }
+    '/dashboard/freelancer/payouts': {
+      id: '/dashboard/freelancer/payouts'
+      path: '/payouts'
+      fullPath: '/dashboard/freelancer/payouts'
+      preLoaderRoute: typeof DashboardFreelancerPayoutsRouteImport
+      parentRoute: typeof DashboardFreelancerRoute
+    }
+    '/dashboard/marketplace/': {
+      id: '/dashboard/marketplace/'
+      path: '/'
+      fullPath: '/dashboard/marketplace/'
+      preLoaderRoute: typeof DashboardMarketplaceIndexRouteImport
+      parentRoute: typeof DashboardMarketplaceRoute
+    }
+    '/dashboard/marketplace/deliveries': {
+      id: '/dashboard/marketplace/deliveries'
+      path: '/deliveries'
+      fullPath: '/dashboard/marketplace/deliveries'
+      preLoaderRoute: typeof DashboardMarketplaceDeliveriesRouteImport
+      parentRoute: typeof DashboardMarketplaceRoute
+    }
+    '/dashboard/marketplace/messages': {
+      id: '/dashboard/marketplace/messages'
+      path: '/messages'
+      fullPath: '/dashboard/marketplace/messages'
+      preLoaderRoute: typeof DashboardMarketplaceMessagesRouteImport
+      parentRoute: typeof DashboardMarketplaceRoute
+    }
+    '/dashboard/marketplace/projects': {
+      id: '/dashboard/marketplace/projects'
+      path: '/projects'
+      fullPath: '/dashboard/marketplace/projects'
+      preLoaderRoute: typeof DashboardMarketplaceProjectsRouteImport
+      parentRoute: typeof DashboardMarketplaceRoute
+    }
+    '/dashboard/projects/$projectId': {
+      id: '/dashboard/projects/$projectId'
+      path: '/projects/$projectId'
+      fullPath: '/dashboard/projects/$projectId'
+      preLoaderRoute: typeof DashboardProjectsProjectIdRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/marketplace/category/$slug': {
+      id: '/marketplace/category/$slug'
+      path: '/category/$slug'
+      fullPath: '/marketplace/category/$slug'
+      preLoaderRoute: typeof MarketplaceCategorySlugRouteImport
+      parentRoute: typeof MarketplaceRoute
+    }
+    '/marketplace/gigs/$id': {
+      id: '/marketplace/gigs/$id'
+      path: '/gigs/$id'
+      fullPath: '/marketplace/gigs/$id'
+      preLoaderRoute: typeof MarketplaceGigsIdRouteImport
+      parentRoute: typeof MarketplaceRoute
+    }
+    '/dashboard/admin/projects/$id': {
+      id: '/dashboard/admin/projects/$id'
+      path: '/$id'
+      fullPath: '/dashboard/admin/projects/$id'
+      preLoaderRoute: typeof DashboardAdminProjectsIdRouteImport
+      parentRoute: typeof DashboardAdminProjectsRoute
     }
     '/dashboard/freelancer/contracts/': {
       id: '/dashboard/freelancer/contracts/'
@@ -1452,13 +1459,6 @@ declare module '@tanstack/react-router' {
       fullPath: '/dashboard/freelancer/contracts/$contractId'
       preLoaderRoute: typeof DashboardFreelancerContractsContractIdRouteImport
       parentRoute: typeof DashboardFreelancerRoute
-    }
-    '/dashboard/admin/projects/$id': {
-      id: '/dashboard/admin/projects/$id'
-      path: '/$id'
-      fullPath: '/dashboard/admin/projects/$id'
-      preLoaderRoute: typeof DashboardAdminProjectsIdRouteImport
-      parentRoute: typeof DashboardAdminProjectsRoute
     }
   }
 }
