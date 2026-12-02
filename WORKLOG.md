@@ -3,7 +3,7 @@
 Newest first, one line per piece of work. Rule: `AGENTS.md` › Work log rule.
 Format: `YYYY-MM-DD | agent | branch → PR | status | what | next step`
 
-- 2026-12-01 | Claude (cloud session dreamy-hopper) | claude/dreamy-hopper-owd13q → no PR yet | done, awaiting owner review | Homepage: fewer repeated sections, new TAKATAK ecosystem block (Workspace, QMAPS, FLEXS, Social, Ads, AI; AHM Verdun as live network site), colour and motion layer recoloured to BRAND.md blues/cyan (no green/magenta brand colour), main merged in; build passes | owner: open a PR or not (repo slated for archive per TK-042); site-wide --primary is still green (header, buttons) and needs an owner decision
+- 2026-12-01 | Claude (cloud session dreamy-hopper) | claude/dreamy-hopper-owd13q → PR #1 | PR #1 |  Homepage: fewer repeated sections, new TAKATAK ecosystem block (Workspace, QMAPS, FLEXS, Social, Ads, AI; AHM Verdun as live network site), colour and motion layer recoloured to BRAND.md blues/cyan (no green/magenta brand colour), main merged in; build passes; TAKATAK skills batch 1 in docs/taktak-skills | owner: open a PR or not (repo slated for archive per TK-042); site-wide --primary is still green (header, buttons) and needs an owner decision
 
 - 2026-10-16 | GPT-6 | main → direct commit | documented | Updated mandatory handoff/status/queue/deployment evidence for Render live prior SHA, new security commits and pending latest CI | Verify CI on main and Render latest SHA; close remaining backend integration gaps
 
