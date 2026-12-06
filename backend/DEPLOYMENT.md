@@ -5,7 +5,9 @@ and wiring the Lovable frontend to it. It does NOT change product behavior.
 
 ---
 
-## 1. Render services (defined in `backend/render.yaml`)
+## 1. Render services (defined in the root `render.yaml`)
+
+> **Database rule:** PostgreSQL is hosted on **Coolify only**. Render must not host the database; MongoDB is forbidden.
 
 | Service | Type | Start command |
 |---|---|---|
@@ -13,13 +15,13 @@ and wiring the Lovable frontend to it. It does NOT change product behavior.
 | `takatak-ai-intake-worker` | worker | `npm run worker:ai-intake` |
 | `takatak-payout-sweep-worker` | worker | `npm run worker:payout` |
 | `takatak-notification-worker` | worker | `npm run worker:notifications` |
-| `takatak-db` | Postgres | managed |
+| Coolify PostgreSQL | Postgres | on Coolify (not Render) |
 
 Health check path: `/health`. Region: `oregon`. Plan: `starter` (scale up later).
 
 First-deploy steps in the Render dashboard:
-1. Create the Blueprint from `backend/render.yaml`.
-2. Confirm the Postgres database is provisioned and `DATABASE_URL` is linked to every service (web + 3 workers).
+1. Create the Blueprint from the root `render.yaml` (owner approval required: paid services).
+2. Confirm the Coolify PostgreSQL resource exists and paste its `DATABASE_URL` into every service (web + 3 workers).
 3. Fill every `sync: false` env var (see §2).
 4. Trigger a manual deploy of the web service; `prisma migrate deploy` runs as part of the build command.
 5. Seed the database once (Render Shell on the web service): `npm run prisma:seed`.
@@ -34,7 +36,7 @@ First-deploy steps in the Render dashboard:
 | Key | Required | Notes |
 |---|---|---|
 | `NODE_ENV` | yes | `production` |
-| `DATABASE_URL` | yes | Linked from `takatak-db` |
+| `DATABASE_URL` | yes | Coolify PostgreSQL connection string |
 | `AUTH_JWT_SECRET` | yes | HS256 shared secret used by the frontend issuer |
 | `AUTH_JWKS_URL` | optional | If using an external JWKS issuer instead of HS256 |
 | `CORS_ORIGINS` | yes | `https://takatak.ca,https://app.takatak.ca,https://*.lovable.app` |
@@ -148,7 +150,7 @@ BASE_URL=https://takatak-backend.onrender.com ./backend/scripts/smoke-test.sh
 
 **Backend (Render web service):** Render dashboard → service → Deploys → pick previous successful deploy → "Rollback to this deploy". The build command re-runs `prisma migrate deploy`; if the rollback predates a destructive migration, restore the database first (next step).
 
-**Database:** Render Postgres → Backups → choose a snapshot taken before the bad deploy → Restore (creates a fresh DB) → swap `DATABASE_URL` on the web service and all workers → redeploy.
+**Database:** Coolify → PostgreSQL resource → Backups → restore a snapshot taken before the bad deploy (into a fresh database) → swap `DATABASE_URL` on the web service and all workers → redeploy.
 
 **Disable workers safely:** in Render, suspend each worker (`takatak-payout-sweep-worker`, `takatak-notification-worker`, `takatak-ai-intake-worker`). No customer-facing state is corrupted because the payout sweep only marks contracts `release_ready` while `STRIPE_CONNECT_ENABLED=false`.
 

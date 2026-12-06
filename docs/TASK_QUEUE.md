@@ -6,7 +6,7 @@ Priority and evidence, as of 2026-10-14. Mark items complete only after checking
 | --- | --- | --- | --- |
 | P0 | Repair frontend dependency installation on Render | Prior deploy 5d8a983 live according to Render; latest pending | Render build succeeds, process starts, GET /healthz is 200 |
 | P0 | Resolve any further Vite/TanStack runtime incompatibility | DONE in CI run 38624516272 (098cc176): health and homepage 200 | SSR homepage and static assets load correctly |
-| P0 | Provision production Postgres/backend safely | blocked on production provisioning/credentials | migrations, GET /ready 200, CORS and frontend API connection valid |
+| P0 | Provision production Postgres/backend safely (Coolify PostgreSQL only, see DECISIONS 2026-12-05) | blocked: Coolify PostgreSQL resource + DATABASE_URL to be provided by owner | migrations, GET /ready 200, CORS and frontend API connection valid |
 | P0 | Secure app identity and product entitlements | partial | tenant- and product-aware integration tests pass |
 | P0 | Confirm payments/webhooks and real payouts | blocked | full provider-confirmed lifecycle and replay tests, secrets and reconciliation |
 | P1 | Implement actual file object-storage uploads | open | authenticated, permission-checked signed upload and verification |

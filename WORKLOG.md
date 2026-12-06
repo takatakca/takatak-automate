@@ -1,5 +1,6 @@
 # Work log
 
+- 2026-12-05 | Taktak | taktak/postgres-coolify-only → PR #2 | PR #2 | render.yaml no longer provisions a paid Render Postgres; DATABASE_URL from Coolify PostgreSQL only (owner rule); docs aligned; docs/BLOCKERS.md (Coolify DB, archive, WordPress copy, paid Render services) | Matt: review/merge PR; provide Coolify DATABASE_URL or confirm archive — signé : Taktak
 - 2026-12-05 | Taktak | main → documentation only | verified / archive-ready | Read-only state audit: HEAD 86fe6bd7509e00eeef580d3b7517c6662246ac7a (2026-12-04 23:53:58 UTC), PR #1 merged, 0 open PRs, 0 open issues; GitHub Actions TAKATAK CI completed success and Vercel status success. Drive registry identifies maintenance as merged and repository as slated for archive (TK-042 referenced in prior registry context, but no separate TK-042 Drive record was found). Historical handoff/status documents from 2026-10-14/16 still record backend/PostgreSQL, production integrations and public endpoint verification as incomplete; current CI does not prove production readiness. No code, deployment, service, credential, Stripe key, DNS or external communication changed. Next: owner/archive process only; no engineering work. — signé : Taktak
 
 Newest first, one line per piece of work. Rule: `AGENTS.md` › Work log rule.
