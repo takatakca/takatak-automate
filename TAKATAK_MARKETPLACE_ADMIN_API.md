@@ -69,7 +69,7 @@ Response:
       "allowsQuote": true,
       "status": "active",
       "active": true,
-      "tags": ["website", "web", "site", "wordpress", "landing", "business"]
+      "tags": ["website", "web", "site", "landing", "business"]
     }
   ]
 }
@@ -97,7 +97,7 @@ Response:
     "allowsQuote": true,
     "status": "active",
     "active": true,
-    "tags": ["website", "wordpress", "landing"],
+    "tags": ["website", "landing"],
     "tiers": [
       { "name": "Basic",    "priceCents": 29900, "deliveryDays": 7,  "revisions": 2,           "includes": ["Up to 3 pages", "Mobile responsive"] },
       { "name": "Standard", "priceCents": 54900, "deliveryDays": 10, "revisions": 3,           "includes": ["Up to 5 pages", "Custom design"] },

@@ -117,7 +117,7 @@ export const MARKETPLACE_PACKAGES: MarketplacePackageDetail[] = [
     id: "website-starter", title: "Starter business website",
     category: "website_design", categoryName: "Website Development",
     blurb: "A clean, responsive 5-page website for your business.",
-    description: "TAKATAK assigns a vetted developer to design and ship a professional WordPress or Next.js website tailored to your business. Mobile responsive, contact form and on-page SEO basics included. TAKATAK reviews the work and only releases payment after you approve.",
+    description: "TAKATAK assigns a vetted developer to design and ship a professional Next.js website tailored to your business. Mobile responsive, contact form and on-page SEO basics included. TAKATAK reviews the work and only releases payment after you approve.",
     thumb: "website", rating: 4.9, reviews: 184,
     tiers: [
       tier("Basic", 299, 7, 2, ["Up to 3 pages", "Mobile responsive", "Contact form", "Basic on-page SEO"]),
@@ -126,7 +126,7 @@ export const MARKETPLACE_PACKAGES: MarketplacePackageDetail[] = [
     ],
     addons: [addon("Extra page", 49, 1), addon("Multilingual setup (FR/EN)", 129, 3), addon("Logo design", 99, 3)],
     faq: [FAQ_OWNERSHIP, FAQ_COMMS, FAQ_REVISIONS],
-    tags: ["website", "web", "site", "wordpress", "landing", "business"],
+    tags: ["website", "web", "site", "landing", "business"],
     relatedServiceKey: "websites", intakeRequired: true,
   }),
   mk({
@@ -164,8 +164,8 @@ export const MARKETPLACE_PACKAGES: MarketplacePackageDetail[] = [
   mk({
     id: "ecommerce-shopify", title: "Ecommerce store setup",
     category: "ecommerce_setup", categoryName: "Website Development",
-    blurb: "Launch-ready Shopify or WooCommerce store.",
-    description: "A fully configured online store: theme, products, payments, taxes and shipping rules. The TAKATAK specialist picks the right platform for your goals (Shopify for fast launches, WooCommerce for full control).",
+    blurb: "Launch-ready Shopify store.",
+    description: "A fully configured online store: theme, products, payments, taxes and shipping rules. The TAKATAK specialist sets it up on Shopify, the platform TAKATAK supports for stores.",
     thumb: "ecommerce", rating: 4.9, reviews: 88,
     tiers: [
       tier("Basic", 349, 7, 2, ["Theme setup", "Up to 10 products", "Payments + shipping"]),
@@ -173,8 +173,8 @@ export const MARKETPLACE_PACKAGES: MarketplacePackageDetail[] = [
       tier("Premium", 1199, 18, "Unlimited", ["Theme customization", "Up to 75 products", "Apps & integrations", "Abandoned cart setup", "30 days support"]),
     ],
     addons: [addon("Extra 10 products", 79, 2), addon("Migration from another platform", 199, 5)],
-    faq: [{ q: "Which platform?", a: "TAKATAK recommends Shopify for speed and WooCommerce for full control. We advise based on your brief." }, FAQ_OWNERSHIP],
-    tags: ["ecommerce", "shop", "shopify", "woocommerce", "store"],
+    faq: [{ q: "Which platform?", a: "TAKATAK builds stores on Shopify. We adapt the setup to your brief." }, FAQ_OWNERSHIP],
+    tags: ["ecommerce", "shop", "shopify", "store"],
     relatedServiceKey: "websites", intakeRequired: true,
   }),
   mk({
@@ -643,7 +643,7 @@ export const MARKETPLACE_PACKAGES: MarketplacePackageDetail[] = [
     id: "product-upload", title: "Ecommerce product upload",
     category: "data_entry", categoryName: "Data & Admin",
     blurb: "Bulk product upload, attributes and variants.",
-    description: "TAKATAK uploads your products (titles, descriptions, attributes, variants and images) to Shopify, WooCommerce or other platforms — clean and ready to sell.",
+    description: "TAKATAK uploads your products (titles, descriptions, attributes, variants and images) to Shopify or other platforms — clean and ready to sell.",
     thumb: "ecommerce", rating: 4.8, reviews: 41,
     tiers: [
       tier("Basic", 79, 3, 1, ["Up to 25 products", "1 platform"]),
