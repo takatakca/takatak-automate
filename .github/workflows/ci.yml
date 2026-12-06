@@ -14,6 +14,18 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  db-rule:
+    name: Database rule (PostgreSQL on Coolify only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check database rule
+        run: node scripts/check-db-rules.mjs
+
   frontend:
     name: Frontend build (Node 22)
     runs-on: ubuntu-latest
