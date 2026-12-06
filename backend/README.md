@@ -196,7 +196,7 @@ The repo includes `backend/render.yaml`. Two paths:
 - Build: `npm install && npm run prisma:generate && npm run build && npm run prisma:deploy`
 - Start: `npm start`
 - Health check: `/health`
-- Add a Render Postgres DB and copy its `DATABASE_URL` into the web service.
+- Use the Coolify PostgreSQL database (Coolify only; never Render Postgres or MongoDB) and copy its `DATABASE_URL` into the web service.
 
 ## Database migrations
 
@@ -297,7 +297,7 @@ No AI keys are ever exposed to the frontend.
 
 ## Remaining manual production setup
 
-1. Create the Render Postgres DB and connect it.
+1. Connect the Coolify PostgreSQL database (Coolify only).
 2. Set all `sync: false` secrets in the Render dashboard.
 3. Deploy the worker as a second Render service (Background Worker).
 4. Configure Upmind to POST to `https://<render-host>/api/public/webhooks/upmind`
@@ -342,7 +342,7 @@ curl -fsS -X POST -H "Content-Type: application/json" -H "x-webhook-signature: $
 
 - Render keeps prior deploys; use **Manual deploy → Previous successful deploy**
   to roll back the web service and the worker independently.
-- For schema rollbacks, restore from a Render Postgres backup; never run
+- For schema rollbacks, restore from a Coolify PostgreSQL backup; never run
   `prisma migrate reset` against production.
 
 ---

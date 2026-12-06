@@ -140,8 +140,12 @@ Never put server secrets behind a `VITE_` prefix — they would ship to the brow
 ## Render Blueprint (one-shot)
 
 The root `render.yaml` provisions everything in one shot: frontend web service,
-backend web service, payout/notification/AI-intake workers, and a Postgres 16
-database. From the Render dashboard: **New → Blueprint → point at this repo**.
+backend web service and payout/notification/AI-intake workers. It does **not**
+create a database: PostgreSQL lives on **Coolify only** (owner rule, 2026-12-05;
+MongoDB forbidden). Each service asks for `DATABASE_URL` (`sync: false`); paste
+the Coolify PostgreSQL connection string. From the Render dashboard:
+**New → Blueprint → point at this repo** (owner approval required: it creates
+paid services).
 
 ## Manual Render setup (if not using the Blueprint)
 
@@ -154,7 +158,7 @@ database. From the Render dashboard: **New → Blueprint → point at this repo*
   - payout: `node dist/workers/payoutSweepWorker.js`
   - notifications: `node dist/workers/notificationWorker.js`
   - AI intake: `node dist/workers/aiIntakeWorker.js`
-- **Postgres** — Render Postgres 16; wire `DATABASE_URL` into backend + workers.
+- **Postgres** — Coolify PostgreSQL 16 only (never Render Postgres, never MongoDB); wire its `DATABASE_URL` into backend + workers.
 
 ### Required backend env (production)
 
