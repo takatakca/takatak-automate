@@ -31,3 +31,13 @@ Backend and workers are not attached to current repo on Render; no Postgres, ver
 ## Verified state on 2026-10-16
 
 The correct Render frontend service successfully deployed `5d8a983` and served a Node process on port 10000 according to provider logs. No external HTTP result could be independently obtained in this environment, and `takatak.ca` remains under its existing independent production arrangement. GitHub Actions 38625048871 passed; the newest security commits are pending their own CI and Render results. This repo is **not complete**, because the actual backend, DB, OTP, payment and storage dependencies are unverified. Security changes now restrict private mediator messages, remove a duplicate admin assignment route, guard project states and validate service catalog keys.
+
+## Verified live on 2026-12-06 (~13:09 EST) — Taktak
+
+- `main` = `40d16aa6` (PR #2 merged: PostgreSQL on Coolify only). 0 open PRs, 0 open issues.
+- GitHub checks on `main`: Frontend build (Node 22) success, Backend Prisma and TypeScript success; Vercel status success.
+- GitHub deployment record: Production `40d16aa6` success (Vercel project `takataksite`).
+- `https://takataksite.vercel.app/` → HTTP 200, title "TAKATAK — Business services marketplace…" (this repo's build). Per-deployment URLs are behind Vercel Authentication.
+- `https://takatak.ca/` → HTTP 200, but it is a Next.js site (other codebase). This repo does **not** serve takatak.ca.
+- `https://takatak-frontend.onrender.com/healthz` → HTTP 503 on two attempts (Render free instance stuck in "waking up"). Not live.
+- Backend/workers/database: not deployed (blocked, see `BLOCKERS.md`). Not production-complete.
