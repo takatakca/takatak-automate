@@ -1,6 +1,6 @@
 # TAKATAK — Blockers (owner decisions needed)
 
-Updated 2026-12-06 by Taktak (B1–B5 open; exact state below). Read with `docs/TASK_QUEUE.md` and `docs/DECISIONS.md`.
+Updated 2026-12-06 by Taktak (B1–B5 open; exact state below). Read with `docs/TASK_QUEUE.md` and `docs/DECISIONS.md`. Step-by-step owner actions: `docs/OWNER_ACTIONS.md`.
 
 | # | Blocker | Why it blocks | What unblocks it |
 |---|---|---|---|
