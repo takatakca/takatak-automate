@@ -107,7 +107,7 @@ async function main() {
         userId: DEMO_CLIENT,
         title: "Demo: Starter business website",
         brief:
-          "Five-page WordPress site for a local bakery. Contact form, photo gallery, on-page SEO.",
+          "Five-page website for a local bakery. Contact form, photo gallery, on-page SEO.",
         category: "website_design",
         budgetCents: 54900,
         status: "assigned",

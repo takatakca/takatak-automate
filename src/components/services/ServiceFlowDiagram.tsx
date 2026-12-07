@@ -2,7 +2,7 @@ import type { FlowKind } from "@/lib/servicePages";
 
 const ICONS: Record<FlowKind, readonly string[]> = {
   domain: ["search", "shield", "network", "globe"],
-  hosting: ["server", "shield", "wordpress", "globe"],
+  hosting: ["server", "shield", "site", "globe"],
   website: ["brief", "design", "build", "launch"],
   design: ["brief", "design", "revise", "launch"],
   marketing: ["target", "megaphone", "users", "chart"],

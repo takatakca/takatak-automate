@@ -59,7 +59,7 @@ export const services: ServiceDefinition[] = [
   {
     key: "hosting",
     title: "Web Hosting",
-    shortDescription: "Reliable hosting for business websites, WordPress, landing pages, and client projects, with upgrade-ready plans.",
+    shortDescription: "Reliable hosting for business websites, landing pages, and client projects, with upgrade-ready plans.",
     longDescription:
       "Litespeed-powered hosting with free migrations, daily backups, AI security monitoring, and 24/7 expert support.",
     category: "infrastructure",

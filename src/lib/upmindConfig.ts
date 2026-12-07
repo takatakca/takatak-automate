@@ -57,7 +57,7 @@ export const UPMIND_HOSTING_PLANS: UpmindHostingPlan[] = [
   {
     key: "bronze",
     name: "Bronze",
-    tagline: "Growing WordPress sites.",
+    tagline: "Growing business sites.",
     productId:
       env.VITE_UPMIND_PLAN_BRONZE ?? "1e96d298-537d-4e75-383b-14e120637085",
   },

@@ -20,7 +20,7 @@ export function UpmindCheckoutPanel() {
       <section>
         <h2 className="text-xl font-semibold">Choose a hosting plan</h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          Managed WordPress hosting in CAD. Add to the same order.
+          Managed website hosting in CAD. Add to the same order.
         </p>
         <div className="mt-4">
           <UpmindHostingPlans />

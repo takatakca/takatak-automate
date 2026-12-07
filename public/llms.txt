@@ -6,7 +6,7 @@
 
 - [Home](/): Overview of TAKATAK services and platform.
 - [Domain search](/domain): Search and register .ca / .com / .net / .org domains.
-- [Hosting plans](/hosting): Managed WordPress and website hosting plans (Portfolio, Bronze, Silver, Gold).
+- [Hosting plans](/hosting): Managed website hosting plans (Portfolio, Bronze, Silver, Gold).
 - [Marketplace](/marketplace): Vetted freelancer packages for websites, design, marketing, and SEO.
 - [Search](/search): Search TAKATAK services and marketplace packages.
 - [Deals](/deals): Current promotions and bundle offers.

@@ -64,9 +64,9 @@ export function BusinessEcosystemSection() {
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Web Hosting</p>
                 <h3 className="mt-3 text-2xl font-bold text-foreground">Hosting built for launch, email, and growth</h3>
-                <p className="mt-2 text-sm leading-6 text-muted-foreground">WordPress-ready plans with SSL, email, cPanel, backups, and TAKATAK-managed support paths.</p>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">Business-ready plans with SSL, email, cPanel, backups, and TAKATAK-managed support paths.</p>
                 <div className="mt-4 flex flex-wrap gap-2">
-                  {['WordPress', 'cPanel', 'SSL', 'Email'].map((c) => <Chip key={c}>{c}</Chip>)}
+                  {['Backups', 'cPanel', 'SSL', 'Email'].map((c) => <Chip key={c}>{c}</Chip>)}
                 </div>
                 <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary">View hosting plans <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" /></span>
               </div>

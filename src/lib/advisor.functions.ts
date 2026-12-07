@@ -48,7 +48,7 @@ export const aiServiceAdvisor = createServerFn({ method: "POST" })
     const push = (r: AdvisorRecommendation) => { if (recs.length < 4) recs.push(r); };
     if (/(domain|\.com|\.ca|name)/.test(q))
       push({ title: "Register a domain", reason: "Your query mentions a domain name.", cta: { label: "Search domains", to: "/domain" } });
-    if (/(host|server|wordpress|cpanel)/.test(q))
+    if (/(host|server|cpanel)/.test(q))
       push({ title: "Web hosting", reason: "You'll need managed hosting to run your site.", cta: { label: "View plans", to: "/hosting" } });
     if (/(website|site|web|landing)/.test(q))
       push({ title: "Website creation", reason: "TAKATAK can build your site end-to-end.", cta: { label: "Start a website", to: "/services/websites" } });

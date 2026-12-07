@@ -21,8 +21,8 @@ import { MARKETPLACE_CATEGORIES } from "./marketplaceCategories";
 
 export const SEARCH_CATALOG: SearchEntry[] = [
   { id: "domain-search", title: "Search & register a domain", kind: "domain", keywords: ["domain", "domains", ".com", ".ca", "register", "dns", "tld", "name"], to: "/domain" },
-  { id: "hosting-plans", title: "Web hosting plans", kind: "hosting", keywords: ["hosting", "host", "cpanel", "wordpress", "server", "ssl", "litespeed"], to: "/hosting" },
-  { id: "svc-websites", title: "Website creation", kind: "service", keywords: ["website", "site", "web", "design", "build", "wordpress"], to: "/services/websites" },
+  { id: "hosting-plans", title: "Web hosting plans", kind: "hosting", keywords: ["hosting", "host", "cpanel", "server", "ssl", "litespeed"], to: "/hosting" },
+  { id: "svc-websites", title: "Website creation", kind: "service", keywords: ["website", "site", "web", "design", "build"], to: "/services/websites" },
   { id: "svc-mobile", title: "Mobile app design", kind: "service", keywords: ["mobile", "app", "ios", "android", "react native"], to: "/services/mobile-apps" },
   { id: "svc-marketing", title: "Online marketing", kind: "service", keywords: ["marketing", "ads", "advertising", "google ads", "facebook ads", "ppc"], to: "/services/marketing" },
   { id: "svc-social", title: "Social media management", kind: "service", keywords: ["social", "instagram", "facebook", "tiktok", "content", "posts"], to: "/services/social-media" },
@@ -44,7 +44,7 @@ export const SEARCH_CATALOG: SearchEntry[] = [
   { id: "freelance-va", title: "Virtual assistance", kind: "freelance", keywords: ["virtual assistant", "va", "admin", "support"], to: "/marketplace/category/virtual_assistance" },
   { id: "freelance-menu", title: "Menu design", kind: "freelance", keywords: ["menu", "restaurant menu", "food menu"], to: "/marketplace/category/menu_design" },
   { id: "freelance-flyer", title: "Flyer design", kind: "freelance", keywords: ["flyer", "poster", "leaflet"], to: "/marketplace/category/flyer_design" },
-  { id: "freelance-ecom", title: "Ecommerce setup", kind: "freelance", keywords: ["ecommerce", "shop", "shopify", "woocommerce", "store"], to: "/marketplace/category/ecommerce_setup" },
+  { id: "freelance-ecom", title: "Ecommerce setup", kind: "freelance", keywords: ["ecommerce", "shop", "shopify", "store"], to: "/marketplace/category/ecommerce_setup" },
   { id: "action-post", title: "Post a custom project", kind: "action", keywords: ["custom", "project", "post", "freelancer", "hire"], to: "/marketplace/post-project" },
 ];
 
@@ -64,7 +64,7 @@ export function classifyIntent(
 ): "domain" | "hosting" | "qmaps" | "flexs" | "freelance" | "service" | "unknown" {
   const s = q.toLowerCase();
   if (/\.(com|ca|net|org|io|app|co)\b/.test(s) || s.includes("domain")) return "domain";
-  if (s.includes("host") || s.includes("cpanel") || s.includes("wordpress hosting")) return "hosting";
+  if (s.includes("host") || s.includes("cpanel") || s.includes("website hosting")) return "hosting";
   if (/(qmaps|google maps|local listing|gbp|google business)/.test(s)) return "qmaps";
   if (/(flexs|lead gen|lead generation|prospect)/.test(s)) return "flexs";
   if (/(freelanc|custom|hire|gig|design|writer|writing|logo|data entry|virtual assistant)/.test(s)) return "freelance";

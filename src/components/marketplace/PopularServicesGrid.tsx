@@ -18,7 +18,7 @@ type Service = {
 };
 
 const SERVICES: Service[] = [
-  { slug: "website_design", title: "Build a fast business website", category: "Website Development", blurb: "Responsive, SEO-ready WordPress or Next.js build with CMS access.", price: "$180", delivery: "5 days", rating: "4.9", reviews: 312, tag: "Most popular", thumb: "website" },
+  { slug: "website_design", title: "Build a fast business website", category: "Website Development", blurb: "Responsive, SEO-ready Next.js build with an easy content editor.", price: "$180", delivery: "5 days", rating: "4.9", reviews: 312, tag: "Most popular", thumb: "website" },
   { slug: "mobile_app_design", title: "iOS & Android app UI design", category: "Mobile App Design", blurb: "Modern app screens with prototype, ready for development handoff.", price: "$250", delivery: "7 days", rating: "4.8", reviews: 184, thumb: "mobile" },
   { slug: "logo_design", title: "Distinctive brand logo design", category: "Logo Design", blurb: "3 unique concepts, unlimited revisions, full source files included.", price: "$25", delivery: "2 days", rating: "5.0", reviews: 821, tag: "Trending", thumb: "logo" },
   { slug: "branding", title: "Full brand identity kit", category: "Branding", blurb: "Logo, colors, typography, and a usage guideline document.", price: "$140", delivery: "6 days", rating: "4.9", reviews: 96, thumb: "branding" },
@@ -27,7 +27,7 @@ const SERVICES: Service[] = [
   { slug: "data_entry", title: "Accurate data entry & cleanup", category: "Data Entry", blurb: "Spreadsheet entry, scraping, and structured cleanup at scale.", price: "$20", delivery: "2 days", rating: "4.9", reviews: 410, thumb: "data" },
   { slug: "menu_design", title: "Restaurant menu design", category: "Menu Design", blurb: "Print-ready menu design with on-brand layout and typography.", price: "$45", delivery: "3 days", rating: "4.9", reviews: 138, thumb: "menu" },
   { slug: "flyer_design", title: "Flyer & promo design", category: "Flyer Design", blurb: "Eye-catching flyer for events, promos, and local advertising.", price: "$30", delivery: "2 days", rating: "4.8", reviews: 201, thumb: "flyer" },
-  { slug: "ecommerce_setup", title: "Shopify / WooCommerce store setup", category: "Ecommerce Setup", blurb: "Storefront, products, payments, and shipping configured end-to-end.", price: "$220", delivery: "7 days", rating: "4.8", reviews: 87, thumb: "ecommerce" },
+  { slug: "ecommerce_setup", title: "Shopify store setup", category: "Ecommerce Setup", blurb: "Storefront, products, payments, and shipping configured end-to-end.", price: "$220", delivery: "7 days", rating: "4.8", reviews: 87, thumb: "ecommerce" },
   { slug: "automation_setup", title: "Workflow automation setup", category: "Automation Setup", blurb: "Connect your tools with reliable, monitored automations.", price: "$120", delivery: "4 days", rating: "4.9", reviews: 64, tag: "New", thumb: "automation" },
   { slug: "ai_tool_setup", title: "AI assistant setup for your business", category: "AI Tool Setup", blurb: "Custom GPT or chatbot trained on your business knowledge base.", price: "$150", delivery: "5 days", rating: "4.9", reviews: 51, tag: "New", thumb: "ai" },
 ];

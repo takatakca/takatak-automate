@@ -4,7 +4,7 @@ Prepared 2026-12-06 by Taktak. Each item below needs Matt (access, money or a de
 
 ## B1 — Coolify PostgreSQL and `DATABASE_URL`
 
-Rule: PostgreSQL on Coolify only. No Render database, no MongoDB (enforced in CI by PR #3).
+Rule: PostgreSQL on Coolify only. No Render database, no MongoDB (enforced in CI since PR #3, merged).
 
 1. In Coolify: **+ New → Database → PostgreSQL 16** (or reuse an existing TAKATAK PostgreSQL). Name it e.g. `takatak-automate-db`. Database `takatak`, a dedicated user, a generated password.
 2. Turn on **scheduled backups** for that database (needed for rollback, see `backend/DEPLOYMENT.md`).
@@ -30,7 +30,7 @@ Check the monthly total that Render shows on the Blueprint screen before confirm
 
 ## B2 — Archive (TK-042)
 
-Order: merge or close PR #3 and PR #4 first (an archived repo is read-only), then GitHub → Settings → **Archive this repository**. Vercel keeps serving the last production build.
+Order: merge or close PR #4 first (PR #3 is merged; an archived repo is read-only), then GitHub → Settings → **Archive this repository**. Vercel keeps serving the last production build.
 
 ## B5 — Housekeeping
 
