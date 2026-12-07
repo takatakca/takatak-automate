@@ -30,11 +30,11 @@ Check the monthly total that Render shows on the Blueprint screen before confirm
 
 ## B2 — Archive (TK-042)
 
-Order: merge or close PR #4 first (PR #3 is merged; an archived repo is read-only), then GitHub → Settings → **Archive this repository**. Vercel keeps serving the last production build.
+PRs #2, #3 and #4 are merged and no PR is open, so archiving can happen now: GitHub → Settings → **Archive this repository**. Vercel keeps serving the last production build.
 
 ## B5 — Housekeeping
 
-- Delete merged branches `taktak/postgres-coolify-only` and `claude/dreamy-hopper-owd13q` (0 commits ahead of `main`): GitHub → Branches → delete.
+- Delete merged branches `taktak/postgres-coolify-only`, `claude/dreamy-hopper-owd13q`, `taktak/db-rule-guard`, `taktak/no-wordpress-copy` (0 commits ahead of `main`): GitHub → Branches → delete.
 - Render free `takatak-frontend` answers 503 on `/healthz`: keep or suspend.
 
 — Taktak
