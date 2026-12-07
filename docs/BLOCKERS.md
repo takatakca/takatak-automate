@@ -1,6 +1,6 @@
 # TAKATAK — Blockers (owner decisions needed)
 
-Updated 2026-12-06 19:25 by Taktak (exact state below). Read with `docs/TASK_QUEUE.md` and `docs/DECISIONS.md`. Step-by-step owner actions: `docs/OWNER_ACTIONS.md`.
+Updated 2026-12-06 20:55 by Taktak (exact state below). Read with `docs/TASK_QUEUE.md` and `docs/DECISIONS.md`. Step-by-step owner actions: `docs/OWNER_ACTIONS.md`.
 
 | # | Blocker | Why it blocks | What unblocks it |
 |---|---|---|---|
@@ -18,6 +18,6 @@ Updated 2026-12-06 19:25 by Taktak (exact state below). Read with `docs/TASK_QUE
 | B2 | No open PR left (PR #4 merged a52e623c). Nothing blocks archiving on the agent side. Vercel keeps serving the last production build (a52e623c). | Archive the repo: GitHub → Settings → Archive this repository. |
 | B3 | DONE: PR #4 merged (a52e623c). Verified live 2026-12-06 ~19:25 EST: `/hosting` and homepage on takataksite.vercel.app no longer mention WordPress. | — |
 | B4 | Blueprint is ready without any paid database; no Render service created. | Explicit yes before any Render Blueprint apply (paid services). |
-| B5 | Merged branches 0 commits ahead of `main`: `taktak/postgres-coolify-only`, `claude/dreamy-hopper-owd13q`, `taktak/db-rule-guard`, `taktak/no-wordpress-copy`. Deletion was refused in the agent session on 2026-12-06 and was not retried. | Delete the four merged branches in GitHub (or grant the agent permission); keep or suspend the Render free frontend (503 on `/healthz` at 13:09). |
+| B5 | Merged branches 0 commits ahead of `main`: `taktak/postgres-coolify-only`, `claude/dreamy-hopper-owd13q`, `taktak/db-rule-guard`, `taktak/no-wordpress-copy`. Deletion retried on owner order 2026-12-06 ~20:55 EST after re-checking each branch is 0 commits ahead: refused by the session's GitHub proxy (HTTP 403 on the REST ref delete and on `git push --delete`). Agent sessions here cannot delete branches. | Delete the four merged branches in GitHub (or grant the agent permission); keep or suspend the Render free frontend (503 on `/healthz` at 13:09). |
 
 Not blocked and already verified 2026-12-05: CI on `main` green (frontend build, backend Prisma/TypeScript), Vercel status success, 0 open issues/PRs before this change. — Taktak
